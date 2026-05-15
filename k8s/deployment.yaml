@@ -1,0 +1,130 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mro-agent-hub
+  labels:
+    app: mro-agent-hub
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: mro-agent-hub
+  template:
+    metadata:
+      labels:
+        app: mro-agent-hub
+    spec:
+      containers:
+        - name: api
+          image: mro-agent-hub:latest
+          command: ["python", "-m", "mro_agent_hub.api.main"]
+          ports:
+            - containerPort: 8000
+          env:
+            - name: MRO_DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mro-secrets
+                  key: database-url
+            - name: MRO_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: mro-secrets
+                  key: api-key
+            - name: MRO_LLM_PROVIDER
+              value: "ollama"
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "250m"
+            limits:
+              memory: "1Gi"
+              cpu: "500m"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 30
+            periodSeconds: 10
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mcp-product-search
+  labels:
+    app: mcp-product-search
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mcp-product-search
+  template:
+    metadata:
+      labels:
+        app: mcp-product-search
+    spec:
+      containers:
+        - name: mcp-product
+          image: mro-agent-hub:latest
+          command: ["python", "-m", "mro_agent_hub.mcp_servers.product_search_server"]
+          ports:
+            - containerPort: 8001
+          resources:
+            requests:
+              memory: "1Gi"
+              cpu: "500m"
+            limits:
+              memory: "2Gi"
+              cpu: "1000m"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mcp-knowledge
+  labels:
+    app: mcp-knowledge
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mcp-knowledge
+  template:
+    metadata:
+      labels:
+        app: mcp-knowledge
+    spec:
+      containers:
+        - name: mcp-knowledge
+          image: mro-agent-hub:latest
+          command: ["python", "-m", "mro_agent_hub.mcp_servers.knowledge_server"]
+          ports:
+            - containerPort: 8002
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mcp-order
+  labels:
+    app: mcp-order
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mcp-order
+  template:
+    metadata:
+      labels:
+        app: mcp-order
+    spec:
+      containers:
+        - name: mcp-order
+          image: mro-agent-hub:latest
+          command: ["python", "-m", "mro_agent_hub.mcp_servers.order_server"]
+          ports:
+            - containerPort: 8003

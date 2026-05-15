@@ -1,0 +1,65 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: mro
+      POSTGRES_PASSWORD: mro
+      POSTGRES_DB: mro_agent_hub
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mro"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  mcp-product:
+    build: .
+    command: python -m mro_agent_hub.mcp_servers.product_search_server
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  mcp-knowledge:
+    build: .
+    command: python -m mro_agent_hub.mcp_servers.knowledge_server
+    ports:
+      - "8002:8002"
+
+  mcp-order:
+    build: .
+    command: python -m mro_agent_hub.mcp_servers.order_server
+    ports:
+      - "8003:8003"
+
+  api:
+    build: .
+    command: python -m mro_agent_hub.api.main
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      MRO_DATABASE_URL: postgresql+asyncpg://mro:mro@postgres:5432/mro_agent_hub
+      MRO_MCP_PRODUCT_URL: http://mcp-product:8001/mcp
+      MRO_MCP_KNOWLEDGE_URL: http://mcp-knowledge:8002/mcp
+      MRO_MCP_ORDER_URL: http://mcp-order:8003/mcp
+      MRO_OLLAMA_BASE_URL: http://host.docker.internal:11434
+    depends_on:
+      - postgres
+      - mcp-product
+      - mcp-knowledge
+      - mcp-order
+    volumes:
+      - ./data:/app/data
+
+volumes:
+  pgdata:

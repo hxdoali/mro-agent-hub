@@ -1,0 +1,37 @@
+[project]
+name = "mro-agent-hub"
+version = "0.1.0"
+description = "Multi-agent MRO digital assistant using LangGraph, MCP tools, and RAG"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.3",
+    "langchain-mcp-adapters>=0.2.2",
+    "langchain-community",
+    "langchain-ollama",
+    "langchain-openai",
+    "mcp>=1.26.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]",
+    "sse-starlette",
+    "faiss-cpu",
+    "sentence-transformers",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "psycopg2-binary",
+    "pydantic>=2.0",
+    "pydantic-settings",
+    "python-dotenv",
+    "httpx",
+    "pytest",
+    "pytest-asyncio",
+]
+
+[project.scripts]
+mro-ingest = "mro_agent_hub.rag.ingest:main"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

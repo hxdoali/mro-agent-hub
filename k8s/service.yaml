@@ -1,0 +1,56 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mro-agent-hub
+spec:
+  selector:
+    app: mro-agent-hub
+  ports:
+    - port: 8000
+      targetPort: 8000
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mcp-product-search
+spec:
+  selector:
+    app: mcp-product-search
+  ports:
+    - port: 8001
+      targetPort: 8001
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mcp-knowledge
+spec:
+  selector:
+    app: mcp-knowledge
+  ports:
+    - port: 8002
+      targetPort: 8002
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mcp-order
+spec:
+  selector:
+    app: mcp-order
+  ports:
+    - port: 8003
+      targetPort: 8003
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: mro-secrets
+type: Opaque
+stringData:
+  database-url: "postgresql+asyncpg://mro:mro@postgres:5432/mro_agent_hub"
+  api-key: "change-me-in-production"
