@@ -4,7 +4,7 @@ from pydantic_settings import BaseSettings
 class Settings(BaseSettings):
     # LLM provider: "ollama" (free, default) or "openai" or "anthropic"
     llm_provider: str = "ollama"
-    llm_model: str = "llama3"
+    llm_model: str = "llama3.2:1b"
 
     # OpenAI/Anthropic keys (only needed if using those providers)
     openai_api_key: str = ""

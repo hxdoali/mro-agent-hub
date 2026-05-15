@@ -58,8 +58,7 @@ async def build_graph() -> StateGraph:
         }
     )
 
-    async with mcp_client:
-        all_tools = await mcp_client.get_tools()
+    all_tools = await mcp_client.get_tools()
 
     product_tools = [t for t in all_tools if t.name in ("search_products", "get_product_details", "compare_products", "browse_category")]
     knowledge_tools = [t for t in all_tools if t.name in ("get_safety_sheet", "search_safety_docs", "get_ppe_requirements")]
