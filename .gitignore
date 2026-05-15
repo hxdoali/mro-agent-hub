@@ -6,3 +6,5 @@ dist/
 build/
 data/faiss_index/
 .venv/
+.pytest_cache/
+*.egg

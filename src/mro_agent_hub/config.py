@@ -2,11 +2,12 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    # LLM provider: "ollama" (free, default) or "openai" or "anthropic"
-    llm_provider: str = "ollama"
-    llm_model: str = "llama3.2:1b"
+    # LLM provider: "groq" (free, recommended), "ollama" (local), "openai", "anthropic"
+    llm_provider: str = "groq"
+    llm_model: str = "meta-llama/llama-4-scout-17b-16e-instruct"
 
-    # OpenAI/Anthropic keys (only needed if using those providers)
+    # API keys (only needed for the provider you're using)
+    groq_api_key: str = ""
     openai_api_key: str = ""
     anthropic_api_key: str = ""
 

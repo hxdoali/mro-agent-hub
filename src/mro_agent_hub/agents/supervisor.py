@@ -91,16 +91,26 @@ async def build_graph() -> StateGraph:
                 return r
         return "direct"
 
+    async def _invoke_with_retry(agent, messages, retries=2):
+        for attempt in range(retries + 1):
+            try:
+                result = await agent.ainvoke({"messages": messages})
+                return result
+            except Exception as e:
+                if attempt < retries and "tool_use_failed" in str(e):
+                    continue
+                raise
+
     async def product_node(state: AgentState) -> dict:
-        result = await product_agent.ainvoke({"messages": state["messages"]})
+        result = await _invoke_with_retry(product_agent, state["messages"])
         return {"messages": result["messages"][-1:]}
 
     async def knowledge_node(state: AgentState) -> dict:
-        result = await knowledge_agent.ainvoke({"messages": state["messages"]})
+        result = await _invoke_with_retry(knowledge_agent, state["messages"])
         return {"messages": result["messages"][-1:]}
 
     async def order_node(state: AgentState) -> dict:
-        result = await order_agent.ainvoke({"messages": state["messages"]})
+        result = await _invoke_with_retry(order_agent, state["messages"])
         return {"messages": result["messages"][-1:]}
 
     async def direct_node(state: AgentState) -> dict:
