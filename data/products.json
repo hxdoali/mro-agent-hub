@@ -1,0 +1,4002 @@
+[
+  {
+    "sku": "MRO-10001",
+    "name": "3M H-700 Series Hard Hat with 4-Point Ratchet Suspension",
+    "description": "ANSI Z89.1 Type I compliant hard hat featuring a 4-point ratchet suspension system for a secure, adjustable fit. Lightweight HDPE shell protects against top impacts and penetration. Ideal for construction, manufacturing, and utility work environments.",
+    "category": "Safety & PPE",
+    "subcategory": "Hard Hats",
+    "brand": "3M",
+    "price": 24.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "material": "HDPE",
+      "suspension": "4-Point Ratchet",
+      "type": "Type I, Class E",
+      "color": "White",
+      "uv_resistant": true
+    },
+    "safety_sheet_id": "SDS-112",
+    "tags": ["hard hat", "head protection", "construction", "ANSI Z89.1"]
+  },
+  {
+    "sku": "MRO-10002",
+    "name": "MSA V-Gard Full-Brim Hard Hat with Fas-Trac III Suspension",
+    "description": "Full-brim polyethylene hard hat with superior rain and sun protection. Fas-Trac III suspension provides easy one-hand adjustment. Designed for construction, mining, and heavy industrial applications requiring ANSI Type I protection.",
+    "category": "Safety & PPE",
+    "subcategory": "Hard Hats",
+    "brand": "MSA Safety",
+    "price": 34.50,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "material": "Polyethylene",
+      "suspension": "Fas-Trac III",
+      "type": "Type I, Class E",
+      "color": "Yellow",
+      "brim_style": "Full Brim"
+    },
+    "safety_sheet_id": null,
+    "tags": ["hard hat", "full brim", "head protection", "mining"]
+  },
+  {
+    "sku": "MRO-10003",
+    "name": "Honeywell Uvex Genesis Safety Glasses - Clear Lens",
+    "description": "Wraparound polycarbonate safety glasses with anti-fog and anti-scratch coating. Ultra-lightweight frame with adjustable temple length provides all-day comfort. Meets ANSI Z87.1+ high-impact rating for industrial eye protection.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Glasses",
+    "brand": "Honeywell",
+    "price": 8.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "lens_material": "Polycarbonate",
+      "lens_color": "Clear",
+      "coating": "Anti-Fog / Anti-Scratch",
+      "uv_protection": "99.9%",
+      "standard": "ANSI Z87.1+"
+    },
+    "safety_sheet_id": "SDS-113",
+    "tags": ["safety glasses", "eye protection", "anti-fog", "clear lens"]
+  },
+  {
+    "sku": "MRO-10004",
+    "name": "3M SecureFit 400 Series Safety Glasses - Amber Lens",
+    "description": "Pressure-diffusion temple technology automatically adjusts to individual head sizes for a secure, comfortable fit. Amber lens enhances contrast in low-light conditions. Ideal for warehousing, inspection, and indoor manufacturing work.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Glasses",
+    "brand": "3M",
+    "price": 11.25,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "lens_material": "Polycarbonate",
+      "lens_color": "Amber",
+      "coating": "Anti-Scratch",
+      "uv_protection": "99.9%",
+      "standard": "ANSI Z87.1+"
+    },
+    "safety_sheet_id": null,
+    "tags": ["safety glasses", "eye protection", "amber lens", "low-light"]
+  },
+  {
+    "sku": "MRO-10005",
+    "name": "Mechanix Wear M-Pact Covert Tactical Gloves",
+    "description": "Heavy-duty impact-resistant work gloves with D3O palm padding for vibration absorption. Thermoplastic rubber knuckle guard protects against crush and pinch injuries. Touchscreen-capable fingertips for device use without glove removal.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "Mechanix Wear",
+    "price": 34.99,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "material": "Synthetic Leather / TPR",
+      "size_range": "S-XXL",
+      "cut_level": "A4",
+      "touchscreen": true,
+      "closure": "Hook & Loop Cuff"
+    },
+    "safety_sheet_id": "SDS-106",
+    "tags": ["work gloves", "impact resistant", "hand protection", "touchscreen"]
+  },
+  {
+    "sku": "MRO-10006",
+    "name": "Ansell HyFlex 11-840 Cut-Resistant Nitrile Gloves",
+    "description": "Lightweight cut-resistant gloves with FORTIX nitrile foam coating for superior grip in oily and wet conditions. Silicone-free construction makes them suitable for automotive and paint shop environments. ANSI Cut Level A2 protection.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "Ansell",
+    "price": 7.85,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "material": "Nylon / Spandex / Nitrile Foam",
+      "size_range": "6-11",
+      "cut_level": "A2",
+      "grip_type": "Nitrile Foam",
+      "silicone_free": true
+    },
+    "safety_sheet_id": "SDS-107",
+    "tags": ["nitrile gloves", "cut resistant", "hand protection", "grip"]
+  },
+  {
+    "sku": "MRO-10007",
+    "name": "3M PELTOR X4A Over-the-Head Earmuffs",
+    "description": "Slim-profile hearing protection earmuffs with 27 dB NRR. Twin-headband design reduces heat buildup for extended wear comfort. Electrically insulated for use around high-voltage electrical equipment in industrial facilities.",
+    "category": "Safety & PPE",
+    "subcategory": "Ear Protection",
+    "brand": "3M",
+    "price": 29.95,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "nrr": "27 dB",
+      "style": "Over-the-Head",
+      "weight": "7.68 oz",
+      "color": "Black/Green",
+      "dielectric": true
+    },
+    "safety_sheet_id": "SDS-124",
+    "tags": ["earmuffs", "hearing protection", "noise reduction", "PELTOR"]
+  },
+  {
+    "sku": "MRO-10008",
+    "name": "Howard Leight MAX-1 Disposable Foam Earplugs - 200 Pair Box",
+    "description": "Contoured T-shape foam earplugs with 33 dB NRR for maximum noise attenuation. Slow-recovery polyurethane foam conforms to individual ear canal shapes. Bulk box ideal for high-traffic safety stations in manufacturing plants.",
+    "category": "Safety & PPE",
+    "subcategory": "Ear Protection",
+    "brand": "Honeywell",
+    "price": 42.50,
+    "unit": "Box of 200 Pairs",
+    "in_stock": true,
+    "specs": {
+      "nrr": "33 dB",
+      "material": "Polyurethane Foam",
+      "type": "Disposable",
+      "color": "Coral",
+      "individually_wrapped": true
+    },
+    "safety_sheet_id": "SDS-125",
+    "tags": ["earplugs", "hearing protection", "disposable", "bulk"]
+  },
+  {
+    "sku": "MRO-10009",
+    "name": "Honeywell Fibre-Metal F400 Face Shield with Headgear",
+    "description": "High-performance polycarbonate face shield with ratchet headgear for chemical splash and impact protection. Optically clear visor provides 99.9% UV protection. Crown protector included for overhead debris in grinding and chipping tasks.",
+    "category": "Safety & PPE",
+    "subcategory": "Face Shields",
+    "brand": "Honeywell",
+    "price": 18.75,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "visor_material": "Polycarbonate",
+      "visor_thickness": "0.060 in",
+      "visor_dimensions": "8\" x 16.5\"",
+      "standard": "ANSI Z87.1+",
+      "uv_protection": "99.9%"
+    },
+    "safety_sheet_id": "SDS-116",
+    "tags": ["face shield", "face protection", "grinding", "splash guard"]
+  },
+  {
+    "sku": "MRO-10010",
+    "name": "3M 6800 Full-Face Reusable Respirator - Medium",
+    "description": "Silicone facepiece respirator with a wide field of vision and bayonet-style cartridge connection. Compatible with 3M 6000 series filters for organic vapor, acid gas, and particulate protection. Center adapter allows use with supplied air systems.",
+    "category": "Safety & PPE",
+    "subcategory": "Respirators",
+    "brand": "3M",
+    "price": 149.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "Medium",
+      "material": "Silicone / Polycarbonate Lens",
+      "filter_connection": "Bayonet",
+      "standard": "NIOSH 42 CFR 84",
+      "supplied_air_compatible": true
+    },
+    "safety_sheet_id": "SDS-101",
+    "tags": ["respirator", "full face", "reusable", "chemical protection"]
+  },
+  {
+    "sku": "MRO-10011",
+    "name": "3M 8210 N95 Particulate Respirator - 20 Pack",
+    "description": "NIOSH-approved disposable N95 respirator with adjustable noseclip and cushioning nose foam. Filters at least 95% of airborne particles including dust, pollen, and certain non-oil-based mists. Lightweight design for extended wear in dusty environments.",
+    "category": "Safety & PPE",
+    "subcategory": "Respirators",
+    "brand": "3M",
+    "price": 22.99,
+    "unit": "Box of 20",
+    "in_stock": true,
+    "specs": {
+      "filtration": "N95",
+      "type": "Disposable Cup",
+      "standard": "NIOSH 42 CFR 84",
+      "exhalation_valve": false,
+      "latex_free": true
+    },
+    "safety_sheet_id": "SDS-108",
+    "tags": ["N95", "dust mask", "disposable respirator", "particulate"]
+  },
+  {
+    "sku": "MRO-10012",
+    "name": "Ergodyne GloWear 8210HL Class 2 Hi-Vis Economy Vest",
+    "description": "ANSI/ISEA 107 Class 2 high-visibility mesh safety vest with 2-inch reflective tape for 360-degree visibility. Lightweight polyester mesh keeps workers cool in warm conditions. Hook-and-loop front closure with interior pocket for badge or ID.",
+    "category": "Safety & PPE",
+    "subcategory": "Hi-Vis Vests",
+    "brand": "Ergodyne",
+    "price": 6.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "class": "Class 2",
+      "material": "Polyester Mesh",
+      "color": "Lime Green",
+      "closure": "Hook & Loop",
+      "size_range": "S/M - 4XL/5XL"
+    },
+    "safety_sheet_id": "SDS-114",
+    "tags": ["hi-vis vest", "reflective", "visibility", "traffic safety"]
+  },
+  {
+    "sku": "MRO-10013",
+    "name": "Honeywell Miller Revolution Full-Body Fall Protection Harness",
+    "description": "Lightweight full-body harness with DualTech webbing that resists moisture and UV damage. Self-contained label pack protects inspection info from abrasion. Quick-connect buckle legs and cam buckle chest strap for fast donning.",
+    "category": "Safety & PPE",
+    "subcategory": "Fall Protection",
+    "brand": "Honeywell",
+    "price": 129.95,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "weight_capacity": "400 lbs",
+      "d_rings": "1 Back, 2 Side",
+      "leg_buckle": "Quick-Connect",
+      "material": "DualTech Polyester/Nylon",
+      "standard": "ANSI Z359.11"
+    },
+    "safety_sheet_id": "SDS-109",
+    "tags": ["fall protection", "harness", "full body", "construction"]
+  },
+  {
+    "sku": "MRO-10014",
+    "name": "3M DBI-SALA Nano-Lok Self-Retracting Lifeline - 6 ft",
+    "description": "Compact self-retracting lifeline designed for use with scaffolding and structural steel work. Twin-leg configuration with snap hooks provides 100% tie-off capability. Automatic braking and impact-absorbing system limits fall arrest forces.",
+    "category": "Safety & PPE",
+    "subcategory": "Fall Protection",
+    "brand": "3M",
+    "price": 299.00,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "length": "6 ft",
+      "configuration": "Twin-Leg",
+      "connector": "Aluminum Snap Hooks",
+      "weight_capacity": "310 lbs",
+      "standard": "ANSI Z359.14"
+    },
+    "safety_sheet_id": "SDS-126",
+    "tags": ["self-retracting lifeline", "fall protection", "SRL", "tie-off"]
+  },
+  {
+    "sku": "MRO-10015",
+    "name": "Timberland PRO 6-Inch Pit Boss Steel Toe Work Boot",
+    "description": "Oil- and slip-resistant work boot with ANSI-rated steel safety toe. Full-grain leather upper with padded top collar for ankle support and comfort. Electrical hazard protection rated up to 600 volts in dry conditions.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Boots",
+    "brand": "Timberland PRO",
+    "price": 109.99,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "toe_type": "Steel",
+      "material": "Full-Grain Leather",
+      "sole": "Rubber",
+      "electrical_hazard": true,
+      "height": "6 inch"
+    },
+    "safety_sheet_id": "SDS-110",
+    "tags": ["steel toe", "work boots", "safety footwear", "slip resistant"]
+  },
+  {
+    "sku": "MRO-10016",
+    "name": "Keen Utility Pittsburgh Composite Toe Waterproof Boot",
+    "description": "Waterproof nubuck leather work boot with lightweight composite safety toe that meets ASTM F2413. KEEN.DRY membrane keeps feet dry in wet conditions. Asymmetrical steel shank for left/right specific support during long shifts.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Boots",
+    "brand": "KEEN Utility",
+    "price": 164.99,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "toe_type": "Composite",
+      "material": "Nubuck Leather",
+      "waterproof": true,
+      "electrical_hazard": true,
+      "standard": "ASTM F2413"
+    },
+    "safety_sheet_id": "SDS-118",
+    "tags": ["composite toe", "waterproof boot", "work boot", "safety footwear"]
+  },
+  {
+    "sku": "MRO-10017",
+    "name": "First Aid Only 25-Person ANSI A Compliant First Aid Kit",
+    "description": "Wall-mountable first aid kit with 89 pieces meeting ANSI/ISEA Z308.1 Type I requirements. Includes adhesive bandages, gauze, antiseptic wipes, cold pack, and CPR barrier. Ideal for small offices, workshops, and job site trailers.",
+    "category": "Safety & PPE",
+    "subcategory": "First Aid Kits",
+    "brand": "First Aid Only",
+    "price": 19.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "capacity": "25 Person",
+      "pieces": 89,
+      "case_material": "Plastic",
+      "wall_mountable": true,
+      "standard": "ANSI/ISEA Z308.1"
+    },
+    "safety_sheet_id": "SDS-120",
+    "tags": ["first aid kit", "emergency", "workplace safety", "ANSI compliant"]
+  },
+  {
+    "sku": "MRO-10018",
+    "name": "Honeywell North 7700 Series Half-Mask Respirator",
+    "description": "Reusable elastomeric half-mask respirator with silicone facepiece for long-term comfort and chemical resistance. North N-Series cartridge compatibility for versatile chemical and particulate protection. Low-profile dual cartridge design improves field of vision.",
+    "category": "Safety & PPE",
+    "subcategory": "Respirators",
+    "brand": "Honeywell",
+    "price": 29.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "Medium/Large",
+      "material": "Silicone",
+      "filter_connection": "N-Series Bayonet",
+      "standard": "NIOSH 42 CFR 84",
+      "exhalation_valve": true
+    },
+    "safety_sheet_id": "SDS-102",
+    "tags": ["half mask", "respirator", "reusable", "silicone"]
+  },
+  {
+    "sku": "MRO-10019",
+    "name": "PIP MaxiFlex Ultimate Nitrile-Coated Work Gloves - 12 Pack",
+    "description": "Micro-foam nitrile-coated gloves with 360-degree breathable liner for superior dexterity and grip. Exceptionally thin 15-gauge nylon/lycra shell provides tactile sensitivity for precision work. Ideal for assembly, packaging, and light maintenance tasks.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "PIP",
+    "price": 39.99,
+    "unit": "Pack of 12 Pairs",
+    "in_stock": true,
+    "specs": {
+      "gauge": "15",
+      "coating": "Micro-Foam Nitrile",
+      "liner": "Nylon / Lycra",
+      "size_range": "XS-XXL",
+      "touchscreen": true
+    },
+    "safety_sheet_id": "SDS-115",
+    "tags": ["nitrile gloves", "dexterity", "assembly", "work gloves"]
+  },
+  {
+    "sku": "MRO-10020",
+    "name": "Jackson Safety V30 Nemesis Safety Glasses - Smoke Lens",
+    "description": "Sport-inspired wraparound safety glasses with smoke-tinted polycarbonate lens for outdoor glare reduction. Soft-touch temple tips and flexible hinges for personalized fit. Exceeds ANSI Z87.1+ and CSA Z94.3 high-impact standards.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Glasses",
+    "brand": "Jackson Safety",
+    "price": 5.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "lens_material": "Polycarbonate",
+      "lens_color": "Smoke",
+      "coating": "Hard-Coat Anti-Scratch",
+      "uv_protection": "99%",
+      "standard": "ANSI Z87.1+"
+    },
+    "safety_sheet_id": null,
+    "tags": ["safety glasses", "smoke lens", "outdoor", "eye protection"]
+  },
+  {
+    "sku": "MRO-10021",
+    "name": "Pyramex Ridgeline Full-Brim Hard Hat - Matte Black",
+    "description": "Cap-style hard hat with graphite pattern finish and 4-point ratchet suspension. Accessory slots compatible with earmuffs, face shields, and cap-mounted lights. ABS shell rated for Class C and Class E electrical protection.",
+    "category": "Safety & PPE",
+    "subcategory": "Hard Hats",
+    "brand": "Pyramex",
+    "price": 27.50,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "material": "ABS",
+      "suspension": "4-Point Ratchet",
+      "type": "Type I, Class C & E",
+      "color": "Matte Black",
+      "accessory_slots": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["hard hat", "graphite pattern", "head protection", "full brim"]
+  },
+  {
+    "sku": "MRO-10022",
+    "name": "Ergodyne ProFlex 818WP Thermal Waterproof Winter Work Gloves",
+    "description": "Insulated winter work gloves with waterproof membrane and Thinsulate lining for cold-weather protection to -10°F. Reinforced palm and fingertips resist abrasion. Terry cloth thumb for wiping sweat and moisture from face.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "Ergodyne",
+    "price": 28.75,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "insulation": "3M Thinsulate",
+      "waterproof": true,
+      "temperature_rating": "-10°F",
+      "material": "Polyurethane Palm",
+      "size_range": "M-XXL"
+    },
+    "safety_sheet_id": "SDS-117",
+    "tags": ["winter gloves", "thermal", "waterproof", "cold weather"]
+  },
+  {
+    "sku": "MRO-10023",
+    "name": "MSA SWX00320 Safety Works Face Shield - Clear Polycarbonate",
+    "description": "Budget-friendly polycarbonate face shield for light grinding, cutting, and splash protection. Pinlock headgear with ratchet adjustment and brow guard. Replaceable visor system for cost-effective long-term use in maintenance shops.",
+    "category": "Safety & PPE",
+    "subcategory": "Face Shields",
+    "brand": "MSA Safety",
+    "price": 12.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "visor_material": "Polycarbonate",
+      "visor_thickness": "0.040 in",
+      "standard": "ANSI Z87.1",
+      "headgear_type": "Pinlock Ratchet",
+      "replaceable_visor": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["face shield", "clear visor", "grinding", "splash protection"]
+  },
+  {
+    "sku": "MRO-10024",
+    "name": "DBI-SALA ExoFit NEX Wind Energy Harness with Seat Sling",
+    "description": "Specialized harness for wind energy technicians with integrated seat sling for extended suspension work. Revolver vertical torso buckles rotate for easy connection. Trauma straps included to reduce suspension trauma risk during rescue delays.",
+    "category": "Safety & PPE",
+    "subcategory": "Fall Protection",
+    "brand": "3M",
+    "price": 485.00,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "weight_capacity": "420 lbs",
+      "d_rings": "Front, Back, Hip",
+      "seat_sling": true,
+      "material": "Nomex / Kevlar Webbing",
+      "standard": "ANSI Z359.11"
+    },
+    "safety_sheet_id": "SDS-127",
+    "tags": ["wind energy", "harness", "fall protection", "seat sling"]
+  },
+  {
+    "sku": "MRO-10025",
+    "name": "Zoll AED Plus Semi-Automatic External Defibrillator",
+    "description": "FDA-approved semi-automatic AED with real-time CPR feedback sensor that monitors compression depth and rate. One-piece electrode pad simplifies placement during emergencies. Five-year battery and electrode shelf life minimizes maintenance requirements.",
+    "category": "Safety & PPE",
+    "subcategory": "First Aid Kits",
+    "brand": "Zoll",
+    "price": 1399.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Semi-Automatic AED",
+      "battery_life": "5 years",
+      "electrode_life": "5 years",
+      "weight": "6.7 lbs",
+      "ip_rating": "IPX4"
+    },
+    "safety_sheet_id": null,
+    "tags": ["AED", "defibrillator", "emergency", "CPR"]
+  },
+  {
+    "sku": "MRO-10026",
+    "name": "Radians SV55-2ZGD Class 2 Heavy-Duty Two-Tone Surveyor Vest",
+    "description": "Heavy-woven two-tone safety vest with 12 pockets for surveying and utility field work. 2-inch contrasting reflective tape on front and back for high visibility in all conditions. Dual mic tabs and padded neck for comfort during extended wear.",
+    "category": "Safety & PPE",
+    "subcategory": "Hi-Vis Vests",
+    "brand": "Radians",
+    "price": 22.95,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "class": "Class 2",
+      "material": "Heavy-Woven Polyester",
+      "color": "Green/Orange",
+      "pockets": 12,
+      "closure": "Zipper"
+    },
+    "safety_sheet_id": null,
+    "tags": ["surveyor vest", "hi-vis", "reflective", "two-tone"]
+  },
+  {
+    "sku": "MRO-10027",
+    "name": "3M 6003 Organic Vapor/Acid Gas Cartridge - 2 Pack",
+    "description": "Bayonet-style replacement cartridges for 3M 6000, 7000, and FF-400 series respirators. Provides protection against organic vapors and acid gases including chlorine, hydrogen chloride, and sulfur dioxide. Change schedule indicator helps track cartridge service life.",
+    "category": "Safety & PPE",
+    "subcategory": "Respirators",
+    "brand": "3M",
+    "price": 16.49,
+    "unit": "Pack of 2",
+    "in_stock": true,
+    "specs": {
+      "type": "OV/AG Cartridge",
+      "connection": "Bayonet",
+      "compatibility": "6000/7000/FF-400 Series",
+      "standard": "NIOSH",
+      "shelf_life": "5 years unopened"
+    },
+    "safety_sheet_id": "SDS-103",
+    "tags": ["respirator cartridge", "organic vapor", "acid gas", "replacement"]
+  },
+  {
+    "sku": "MRO-10028",
+    "name": "Wells Lamont HydraHyde Leather Work Gloves - Large",
+    "description": "Premium grain cowhide leather work gloves with HydraHyde water-resistant treatment. Spandex back allows flexibility and breathability while maintaining durable palm protection. Reinforced ball patch and thumb saddle resist wear in high-contact areas.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "Wells Lamont",
+    "price": 15.99,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "material": "Grain Cowhide Leather",
+      "treatment": "HydraHyde Water-Resistant",
+      "size": "Large",
+      "back_material": "Spandex",
+      "reinforced_areas": "Palm, Thumb Saddle"
+    },
+    "safety_sheet_id": "SDS-123",
+    "tags": ["leather gloves", "work gloves", "water resistant", "cowhide"]
+  },
+  {
+    "sku": "MRO-10029",
+    "name": "Moldex 6800 SparkPlugs Reusable Earplugs with Cord",
+    "description": "Reusable earplugs with unique spark-plug shape that conforms to the ear canal for a secure fit. 30 dB NRR provides reliable hearing protection in noisy environments. Detachable cord prevents loss and allows neck carry between noisy areas.",
+    "category": "Safety & PPE",
+    "subcategory": "Ear Protection",
+    "brand": "Moldex",
+    "price": 3.25,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "nrr": "30 dB",
+      "material": "TPE",
+      "type": "Reusable",
+      "corded": true,
+      "washable": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["earplugs", "reusable", "hearing protection", "corded"]
+  },
+  {
+    "sku": "MRO-10030",
+    "name": "Kidde Pro 210 2-A:10-B:C Fire Extinguisher",
+    "description": "Multipurpose dry chemical fire extinguisher for Class A, B, and C fires. Rechargeable steel cylinder with easy-to-read pressure gauge. Meets OSHA requirements for workplace fire safety; includes wall-mount bracket for quick access.",
+    "category": "Safety & PPE",
+    "subcategory": "First Aid Kits",
+    "brand": "Kidde",
+    "price": 49.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "rating": "2-A:10-B:C",
+      "agent": "Monoammonium Phosphate",
+      "weight": "4 lbs",
+      "discharge_range": "10-15 ft",
+      "rechargeable": true
+    },
+    "safety_sheet_id": "SDS-111",
+    "tags": ["fire extinguisher", "fire safety", "dry chemical", "workplace"]
+  },
+  {
+    "sku": "MRO-10031",
+    "name": "MCR Safety Crews Swagger SR1 Safety Glasses - Indoor/Outdoor",
+    "description": "Lightweight wraparound safety glasses with indoor/outdoor mirror lens for transitioning between work areas. Non-slip rubber temples and nose piece ensure stability. Duramass scratch-resistant coating extends lens life in demanding environments.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Glasses",
+    "brand": "MCR Safety",
+    "price": 4.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "lens_material": "Polycarbonate",
+      "lens_color": "Indoor/Outdoor Mirror",
+      "coating": "Duramass Anti-Scratch",
+      "uv_protection": "99.9%",
+      "standard": "ANSI Z87.1+"
+    },
+    "safety_sheet_id": null,
+    "tags": ["safety glasses", "mirror lens", "indoor outdoor", "eye protection"]
+  },
+  {
+    "sku": "MRO-10032",
+    "name": "Honeywell Salisbury Arc Flash Face Shield Kit - 12 cal/cm²",
+    "description": "Arc-rated face shield and hard hat combination providing 12 cal/cm² ATPV protection for electrical workers. Anti-fog polycarbonate lens with chin guard. Meets NFPA 70E Category 2 requirements for arc flash hazard protection.",
+    "category": "Safety & PPE",
+    "subcategory": "Face Shields",
+    "brand": "Honeywell",
+    "price": 84.95,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "arc_rating": "12 cal/cm²",
+      "category": "NFPA 70E Cat 2",
+      "lens_material": "Polycarbonate",
+      "includes_hard_hat": true,
+      "anti_fog": true
+    },
+    "safety_sheet_id": "SDS-121",
+    "tags": ["arc flash", "face shield", "electrical safety", "NFPA 70E"]
+  },
+  {
+    "sku": "MRO-10033",
+    "name": "Occunomix LUX-SSETP2B Class 3 Hi-Vis Two-Tone T-Shirt",
+    "description": "Moisture-wicking ANSI Class 3 hi-vis t-shirt with segmented 2-inch reflective tape. Lightweight birdseye mesh fabric keeps workers cool during outdoor summer work. Black bottom front resists stains for a professional appearance.",
+    "category": "Safety & PPE",
+    "subcategory": "Hi-Vis Vests",
+    "brand": "OccuNomix",
+    "price": 17.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "class": "Class 3",
+      "material": "Birdseye Polyester Mesh",
+      "color": "Fluorescent Yellow/Black",
+      "reflective_tape": "2-inch Segmented",
+      "size_range": "M-5XL"
+    },
+    "safety_sheet_id": null,
+    "tags": ["hi-vis shirt", "Class 3", "moisture wicking", "summer"]
+  },
+  {
+    "sku": "MRO-10034",
+    "name": "Ansell AlphaTec 58-335 Chemical-Resistant Nitrile Gloves",
+    "description": "15-mil nitrile gloves providing chemical splash protection against oils, fuels, solvents, and certain acids. Flock-lined interior for comfort and easy donning. 13-inch length provides forearm protection during chemical handling tasks.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "Ansell",
+    "price": 4.25,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "material": "Nitrile",
+      "thickness": "15 mil",
+      "length": "13 in",
+      "lining": "Flock-Lined",
+      "size_range": "7-11"
+    },
+    "safety_sheet_id": "SDS-105",
+    "tags": ["chemical gloves", "nitrile", "chemical resistant", "solvent"]
+  },
+  {
+    "sku": "MRO-10035",
+    "name": "Wolverine Floorhand Waterproof Steel-Toe 6-Inch Boot",
+    "description": "Full-grain leather work boot with cement-constructed waterproof design for durability. Removable full-cushion footbed and rubber lug outsole for all-terrain traction. Steel safety toe meets ASTM F2413-18 M/I/75/C/75 standards.",
+    "category": "Safety & PPE",
+    "subcategory": "Safety Boots",
+    "brand": "Wolverine",
+    "price": 89.99,
+    "unit": "Pair",
+    "in_stock": true,
+    "specs": {
+      "toe_type": "Steel",
+      "material": "Full-Grain Leather",
+      "waterproof": true,
+      "outsole": "Rubber Lug",
+      "standard": "ASTM F2413-18"
+    },
+    "safety_sheet_id": "SDS-119",
+    "tags": ["steel toe", "waterproof boot", "work boot", "lug sole"]
+  },
+  {
+    "sku": "MRO-10036",
+    "name": "Brady BMP21-PLUS Portable Label Printer for Safety Signs",
+    "description": "Handheld label printer for creating durable safety signs, wire markers, and pipe labels on-site. Prints on vinyl, polyester, and heat-shrink labels up to 3/4-inch wide. Drop-resistant rubber bumper withstands jobsite conditions.",
+    "category": "Safety & PPE",
+    "subcategory": "First Aid Kits",
+    "brand": "Brady",
+    "price": 249.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "print_width": "0.75 in max",
+      "resolution": "203 dpi",
+      "battery_type": "6x AA or AC Adapter",
+      "materials": "Vinyl, Polyester, Heat-Shrink",
+      "drop_rated": "6 ft"
+    },
+    "safety_sheet_id": null,
+    "tags": ["label printer", "safety signs", "wire markers", "portable"]
+  },
+  {
+    "sku": "MRO-10037",
+    "name": "3M PELTOR WS Alert XPI Bluetooth Earmuffs",
+    "description": "Smart hearing protection earmuffs with Bluetooth connectivity and ambient sound monitoring. Level-dependent technology amplifies low-level sounds while blocking hazardous noise above 82 dB. Rechargeable battery lasts up to 40 hours per charge.",
+    "category": "Safety & PPE",
+    "subcategory": "Ear Protection",
+    "brand": "3M",
+    "price": 399.00,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "nrr": "26 dB",
+      "bluetooth": "5.0",
+      "battery_life": "40 hours",
+      "ambient_monitoring": true,
+      "weight": "12.6 oz"
+    },
+    "safety_sheet_id": null,
+    "tags": ["bluetooth earmuffs", "smart hearing", "level-dependent", "rechargeable"]
+  },
+  {
+    "sku": "MRO-10038",
+    "name": "PIP Kut-Gard Kevlar/Steel Cut-Resistant Sleeve - 18 inch",
+    "description": "ANSI Cut Level A4 arm protection sleeve made from Kevlar and steel fiber blend. 18-inch length protects from wrist to above the elbow. Thumb slot secures sleeve in place during glass handling, metal stamping, and sharp material work.",
+    "category": "Safety & PPE",
+    "subcategory": "Gloves",
+    "brand": "PIP",
+    "price": 11.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "material": "Kevlar / Steel Fiber",
+      "length": "18 in",
+      "cut_level": "A4",
+      "thumb_slot": true,
+      "color": "Yellow"
+    },
+    "safety_sheet_id": "SDS-122",
+    "tags": ["cut resistant sleeve", "arm protection", "Kevlar", "glass handling"]
+  },
+  {
+    "sku": "MRO-10039",
+    "name": "Ergodyne Squids 3101 Tool Lanyard - Stainless Steel Carabiner",
+    "description": "Tool tethering lanyard rated for tools up to 15 lbs to prevent dropped object injuries at height. Elastic stretch design extends from 35 to 52 inches for comfortable reach. Stainless steel locking carabiner attaches securely to harness D-rings.",
+    "category": "Safety & PPE",
+    "subcategory": "Fall Protection",
+    "brand": "Ergodyne",
+    "price": 14.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "capacity": "15 lbs",
+      "length": "35-52 in extended",
+      "connector": "Stainless Steel Carabiner",
+      "material": "Elastic Webbing",
+      "standard": "ANSI/ISEA 121"
+    },
+    "safety_sheet_id": null,
+    "tags": ["tool lanyard", "dropped objects", "fall protection", "tethering"]
+  },
+  {
+    "sku": "MRO-10040",
+    "name": "SAS Safety Corp Deluxe Lockout/Tagout Kit - 35 Piece",
+    "description": "Comprehensive LOTO kit with padlocks, hasps, valve lockouts, circuit breaker lockouts, and danger tags. Includes durable carrying case with labeled compartments. OSHA-compliant system for energy isolation during machine maintenance and servicing.",
+    "category": "Safety & PPE",
+    "subcategory": "First Aid Kits",
+    "brand": "SAS Safety",
+    "price": 89.95,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "pieces": 35,
+      "padlocks_included": 6,
+      "hasps_included": 2,
+      "case_type": "Molded Plastic",
+      "standard": "OSHA 29 CFR 1910.147"
+    },
+    "safety_sheet_id": null,
+    "tags": ["lockout tagout", "LOTO", "safety kit", "energy isolation"]
+  },
+  {
+    "sku": "MRO-10101",
+    "name": "DeWalt DCD791D2 20V MAX XR Brushless Compact Drill/Driver Kit",
+    "description": "High-performance brushless motor drill delivering 460 unit watts out and up to 2,000 RPM. Compact 6.9-inch front-to-back length fits into tight spaces. Kit includes two 20V MAX 2.0Ah batteries, charger, and contractor bag.",
+    "category": "Power Tools",
+    "subcategory": "Cordless Drills",
+    "brand": "DeWalt",
+    "price": 179.00,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "voltage": "20V MAX",
+      "motor": "Brushless",
+      "max_rpm": 2000,
+      "chuck_size": "1/2 in",
+      "batteries_included": 2
+    },
+    "safety_sheet_id": null,
+    "tags": ["cordless drill", "brushless", "20V", "compact"]
+  },
+  {
+    "sku": "MRO-10102",
+    "name": "Milwaukee M18 FUEL 1/2-Inch Hammer Drill/Driver",
+    "description": "POWERSTATE brushless motor delivers 1,200 in-lbs of torque for demanding concrete and masonry drilling. REDLINK PLUS intelligence prevents overload damage to tool and battery. All-metal ratcheting chuck provides superior bit grip under heavy loads.",
+    "category": "Power Tools",
+    "subcategory": "Cordless Drills",
+    "brand": "Milwaukee",
+    "price": 199.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "motor": "POWERSTATE Brushless",
+      "max_torque": "1,200 in-lbs",
+      "chuck_size": "1/2 in",
+      "speed_settings": 2
+    },
+    "safety_sheet_id": null,
+    "tags": ["hammer drill", "brushless", "M18", "masonry"]
+  },
+  {
+    "sku": "MRO-10103",
+    "name": "Bosch GDX18V-1800CB25 18V Freak Two-in-One Impact Driver/Wrench",
+    "description": "Dual-function tool operates as both 1/4-inch hex impact driver and 1/2-inch square impact wrench. 1,800 in-lbs of torque with 4 speed settings for precision fastening. Connected via Bluetooth to Bosch Toolbox app for custom settings.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "Bosch",
+    "price": 249.00,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "max_torque": "1,800 in-lbs",
+      "drive": "1/4 in Hex + 1/2 in Square",
+      "speed_settings": 4,
+      "bluetooth": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["impact driver", "impact wrench", "two-in-one", "Bluetooth"]
+  },
+  {
+    "sku": "MRO-10104",
+    "name": "Milwaukee M18 FUEL SURGE 1/4-Inch Hex Hydraulic Driver",
+    "description": "Hydraulic impact mechanism delivers 450 ft-lbs of nut-busting torque while being 50% quieter than standard impact drivers. FLUID-DRIVE hydraulic powertrain reduces fastener cam-out and material damage. Ideal for interior finishing and noise-sensitive environments.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "Milwaukee",
+    "price": 179.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "max_torque": "450 ft-lbs",
+      "drive": "1/4 in Hex",
+      "mechanism": "Hydraulic",
+      "noise_reduction": "50%"
+    },
+    "safety_sheet_id": null,
+    "tags": ["hydraulic driver", "quiet", "impact driver", "interior"]
+  },
+  {
+    "sku": "MRO-10105",
+    "name": "DeWalt DCG413B 20V MAX XR 4-1/2 Inch Angle Grinder",
+    "description": "Brushless angle grinder with kickback brake that stops the wheel when a bind-up is detected. Electronic clutch reduces the inertia of the motor and gear train to extend tool life. Tool-free quick-change wheel guard for fast disc swaps.",
+    "category": "Power Tools",
+    "subcategory": "Angle Grinders",
+    "brand": "DeWalt",
+    "price": 149.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "20V MAX",
+      "disc_size": "4.5 in / 5 in",
+      "motor": "Brushless",
+      "max_rpm": 9000,
+      "brake": "Kickback Brake"
+    },
+    "safety_sheet_id": null,
+    "tags": ["angle grinder", "brushless", "kickback brake", "metal cutting"]
+  },
+  {
+    "sku": "MRO-10106",
+    "name": "Makita GA5053R 4-1/2 / 5 Inch Paddle Switch Angle Grinder",
+    "description": "Corded 11-amp angle grinder with anti-vibration technology for reduced operator fatigue. Super Joint System prevents gear damage from impacts. Lock-on/off paddle switch with safety trigger for continuous operation during extended grinding sessions.",
+    "category": "Power Tools",
+    "subcategory": "Angle Grinders",
+    "brand": "Makita",
+    "price": 109.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "power": "11 Amp",
+      "disc_size": "4.5 in / 5 in",
+      "motor": "Brushed",
+      "max_rpm": 11000,
+      "power_source": "Corded"
+    },
+    "safety_sheet_id": null,
+    "tags": ["angle grinder", "corded", "paddle switch", "anti-vibration"]
+  },
+  {
+    "sku": "MRO-10107",
+    "name": "Milwaukee M18 FUEL 7-1/4 Inch Circular Saw",
+    "description": "Brushless circular saw delivering corded-equivalent cutting performance with 5,800 RPM no-load speed. Magnesium upper and lower guards reduce weight to 8.0 lbs. Integrated rafter hook and LED light for jobsite convenience.",
+    "category": "Power Tools",
+    "subcategory": "Circular Saws",
+    "brand": "Milwaukee",
+    "price": 219.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "blade_size": "7.25 in",
+      "max_rpm": 5800,
+      "bevel_capacity": "53°",
+      "weight": "8.0 lbs"
+    },
+    "safety_sheet_id": null,
+    "tags": ["circular saw", "brushless", "cordless", "framing"]
+  },
+  {
+    "sku": "MRO-10108",
+    "name": "DeWalt DWE575SB 7-1/4 Inch Lightweight Circular Saw",
+    "description": "Corded circular saw weighing only 8.8 lbs with integrated dust blower to keep cut line visible. 15-amp motor provides 5,200 RPM for fast rip and crosscuts in framing lumber. Electric brake stops blade in under 3 seconds for safety.",
+    "category": "Power Tools",
+    "subcategory": "Circular Saws",
+    "brand": "DeWalt",
+    "price": 129.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "power": "15 Amp",
+      "blade_size": "7.25 in",
+      "max_rpm": 5200,
+      "cut_depth_90": "2.55 in",
+      "electric_brake": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["circular saw", "corded", "lightweight", "framing"]
+  },
+  {
+    "sku": "MRO-10109",
+    "name": "Milwaukee M18 FUEL SAWZALL Reciprocating Saw",
+    "description": "Cordless reciprocating saw with 1-1/4 inch stroke length and 3,000 SPM for aggressive cutting in wood, metal, and pipe. FIXTEC blade clamp enables tool-free blade changes. REDLITHIUM intelligence optimizes power delivery for maximum blade life.",
+    "category": "Power Tools",
+    "subcategory": "Reciprocating Saws",
+    "brand": "Milwaukee",
+    "price": 199.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "stroke_length": "1.25 in",
+      "max_spm": 3000,
+      "blade_clamp": "FIXTEC",
+      "orbital_action": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["reciprocating saw", "SAWZALL", "demolition", "cordless"]
+  },
+  {
+    "sku": "MRO-10110",
+    "name": "Bosch GBH2-28L SDS-Plus Bulldog Xtreme Max Rotary Hammer",
+    "description": "1-1/8 inch SDS-Plus rotary hammer with Vibration Control side handle reducing vibration by up to 30%. 8.5-amp motor delivers 2.4 ft-lbs of impact energy for concrete and masonry drilling. Three modes: rotary hammer, hammer only, and rotation only.",
+    "category": "Power Tools",
+    "subcategory": "Rotary Hammers",
+    "brand": "Bosch",
+    "price": 259.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "power": "8.5 Amp",
+      "impact_energy": "2.4 ft-lbs",
+      "chuck": "SDS-Plus",
+      "modes": 3,
+      "vibration_control": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["rotary hammer", "SDS-Plus", "concrete", "vibration control"]
+  },
+  {
+    "sku": "MRO-10111",
+    "name": "DeWalt D26960K Heavy Duty Heat Gun Kit with LCD Display",
+    "description": "Variable-temperature heat gun adjustable from 150°F to 1,100°F with integrated LCD readout. 13-amp motor produces up to 16 CFM airflow. Kit includes flat, deflector, and cone nozzles in a blow-molded carrying case for heat shrink and paint removal.",
+    "category": "Power Tools",
+    "subcategory": "Heat Guns",
+    "brand": "DeWalt",
+    "price": 94.99,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "power": "13 Amp",
+      "temp_range": "150-1,100°F",
+      "airflow": "16 CFM max",
+      "display": "LCD",
+      "nozzles_included": 3
+    },
+    "safety_sheet_id": null,
+    "tags": ["heat gun", "variable temperature", "LCD", "paint removal"]
+  },
+  {
+    "sku": "MRO-10112",
+    "name": "Milwaukee M18 FUEL Die Grinder - Variable Speed",
+    "description": "Cordless die grinder with variable speed from 0 to 25,000 RPM for material removal, surface preparation, and deburring. 1/4-inch and 1/8-inch collet included for versatile accessory compatibility. Compact barrel grip for one-handed operation in tight spaces.",
+    "category": "Power Tools",
+    "subcategory": "Die Grinders",
+    "brand": "Milwaukee",
+    "price": 249.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "max_rpm": 25000,
+      "collet_sizes": "1/4 in, 1/8 in",
+      "motor": "Brushless",
+      "variable_speed": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["die grinder", "deburring", "cordless", "variable speed"]
+  },
+  {
+    "sku": "MRO-10113",
+    "name": "Makita XRJ05Z 18V LXT Compact Reciprocating Saw",
+    "description": "Compact and lightweight cordless reciprocating saw ideal for overhead cutting and plumbing work in confined spaces. Variable speed trigger with 0-3,000 SPM for material-specific cutting control. Tool-less blade change system for quick blade swaps.",
+    "category": "Power Tools",
+    "subcategory": "Reciprocating Saws",
+    "brand": "Makita",
+    "price": 139.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "stroke_length": "7/8 in",
+      "max_spm": 3000,
+      "blade_change": "Tool-less",
+      "weight": "3.9 lbs"
+    },
+    "safety_sheet_id": null,
+    "tags": ["reciprocating saw", "compact", "cordless", "plumbing"]
+  },
+  {
+    "sku": "MRO-10114",
+    "name": "DeWalt DCD996B 20V MAX XR 3-Speed Hammer Drill/Driver",
+    "description": "Premium brushless hammer drill with 3-speed transmission providing optimal speed and torque for each application. 820 unit watts out delivers maximum power under load. Heavy-duty 1/2-inch ratcheting metal chuck for secure bit retention.",
+    "category": "Power Tools",
+    "subcategory": "Cordless Drills",
+    "brand": "DeWalt",
+    "price": 159.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "20V MAX",
+      "motor": "Brushless",
+      "speeds": 3,
+      "max_rpm": 2250,
+      "max_bpm": 38250
+    },
+    "safety_sheet_id": null,
+    "tags": ["hammer drill", "3-speed", "brushless", "heavy duty"]
+  },
+  {
+    "sku": "MRO-10115",
+    "name": "Bosch 1250DEVS 6-Inch Dual-Mode Random Orbit Sander/Polisher",
+    "description": "Versatile 6.5-amp sander with both random orbit and polishing modes in a single tool. Variable speed from 4,500 to 12,000 OPM for fine-finishing wood, metal, and composites. Integral vacuum pickup reduces airborne dust up to 90%.",
+    "category": "Power Tools",
+    "subcategory": "Circular Saws",
+    "brand": "Bosch",
+    "price": 189.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "power": "6.5 Amp",
+      "pad_size": "6 in",
+      "speed_range": "4,500-12,000 OPM",
+      "modes": "Random Orbit / Polishing",
+      "dust_collection": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["orbital sander", "polisher", "dual mode", "dust collection"]
+  },
+  {
+    "sku": "MRO-10116",
+    "name": "Hilti TE 30-A36 36V Cordless Combihammer",
+    "description": "High-performance cordless combihammer for drilling and chiseling in concrete and masonry up to 1-1/8 inch diameter. Active Vibration Reduction minimizes operator fatigue during prolonged demolition. Dust Removal System with integrated vacuum port.",
+    "category": "Power Tools",
+    "subcategory": "Rotary Hammers",
+    "brand": "Hilti",
+    "price": 499.00,
+    "unit": "Kit",
+    "in_stock": false,
+    "specs": {
+      "voltage": "36V",
+      "impact_energy": "3.3 ft-lbs",
+      "chuck": "SDS-Plus",
+      "max_drill_diameter": "1.125 in",
+      "vibration_reduction": "Active"
+    },
+    "safety_sheet_id": null,
+    "tags": ["combihammer", "cordless", "concrete", "demolition"]
+  },
+  {
+    "sku": "MRO-10117",
+    "name": "Ingersoll Rand 231C Super-Duty 1/2-Inch Air Impact Wrench",
+    "description": "Pneumatic impact wrench with 600 ft-lbs max reverse torque for automotive and heavy equipment applications. Twin-hammer mechanism provides consistent power with minimal vibration. Ergonomic handle with built-in air regulator for variable torque control.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "Ingersoll Rand",
+    "price": 169.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "drive_size": "1/2 in",
+      "max_torque": "600 ft-lbs reverse",
+      "air_inlet": "3/8 in NPT",
+      "avg_air_consumption": "4 CFM",
+      "power_source": "Pneumatic"
+    },
+    "safety_sheet_id": null,
+    "tags": ["air impact wrench", "pneumatic", "automotive", "half inch"]
+  },
+  {
+    "sku": "MRO-10118",
+    "name": "Milwaukee M12 FUEL Oscillating Multi-Tool",
+    "description": "Compact 12V oscillating tool with STARLOCK accessory interface for tool-free blade changes. Variable speed from 11,000 to 20,000 OPM for cutting, sanding, and scraping. Integrated LED light illuminates work area in cabinets and tight spaces.",
+    "category": "Power Tools",
+    "subcategory": "Die Grinders",
+    "brand": "Milwaukee",
+    "price": 149.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "12V",
+      "speed_range": "11,000-20,000 OPM",
+      "accessory_interface": "STARLOCK",
+      "motor": "Brushless",
+      "led_light": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["oscillating tool", "multi-tool", "compact", "trim work"]
+  },
+  {
+    "sku": "MRO-10119",
+    "name": "Metabo HPT CR36DA MultiVolt 36V Reciprocating Saw",
+    "description": "Dual-voltage reciprocating saw compatible with both 18V and 36V MultiVolt batteries. 1-1/4 inch stroke length with orbital action for aggressive wood cutting. IP56 dust and water resistance for outdoor construction use.",
+    "category": "Power Tools",
+    "subcategory": "Reciprocating Saws",
+    "brand": "Metabo HPT",
+    "price": 219.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "36V / 18V MultiVolt",
+      "stroke_length": "1.25 in",
+      "max_spm": 3000,
+      "ip_rating": "IP56",
+      "orbital_action": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["reciprocating saw", "MultiVolt", "outdoor", "cordless"]
+  },
+  {
+    "sku": "MRO-10120",
+    "name": "DeWalt DCF850B ATOMIC 20V MAX 1/4-Inch Impact Driver",
+    "description": "Compact ATOMIC impact driver with 1,700 in-lbs of torque in a sub-5 inch front-to-back length. 3-speed selector for precision control when driving small fasteners or lag bolts. Compatible with all DeWalt 20V MAX batteries and chargers.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "DeWalt",
+    "price": 119.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "20V MAX",
+      "max_torque": "1,700 in-lbs",
+      "drive": "1/4 in Hex",
+      "speeds": 3,
+      "length": "4.93 in"
+    },
+    "safety_sheet_id": null,
+    "tags": ["impact driver", "compact", "ATOMIC", "fastening"]
+  },
+  {
+    "sku": "MRO-10121",
+    "name": "Wagner SMART Sidekick Heat Gun",
+    "description": "Compact heat gun with dual-temperature settings of 750°F and 1,000°F for heat shrink tubing, embossing, and adhesive removal. Integrated stand allows hands-free operation. Lightweight 1.5-lb design with ergonomic soft grip for detailed work.",
+    "category": "Power Tools",
+    "subcategory": "Heat Guns",
+    "brand": "Wagner",
+    "price": 32.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "power": "1,200W",
+      "temp_settings": "750°F / 1,000°F",
+      "weight": "1.5 lbs",
+      "hands_free_stand": true,
+      "power_source": "Corded"
+    },
+    "safety_sheet_id": null,
+    "tags": ["heat gun", "compact", "heat shrink", "crafting"]
+  },
+  {
+    "sku": "MRO-10122",
+    "name": "Makita XAG04Z 18V LXT 4-1/2 / 5 Inch Cut-Off/Angle Grinder",
+    "description": "Brushless cordless grinder with automatic speed change technology that adjusts cutting speed under load. Electric brake stops wheel rotation quickly for safe disc changes. Labyrinth construction seals motor from dust and debris contamination.",
+    "category": "Power Tools",
+    "subcategory": "Angle Grinders",
+    "brand": "Makita",
+    "price": 139.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "disc_size": "4.5 in / 5 in",
+      "motor": "Brushless",
+      "max_rpm": 8500,
+      "auto_speed_change": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["angle grinder", "cordless", "cut-off", "brushless"]
+  },
+  {
+    "sku": "MRO-10123",
+    "name": "Bosch GBH18V-26DK15 18V Bulldog Rotary Hammer Kit",
+    "description": "Cordless SDS-Plus rotary hammer with KickBack Control and Electronic Precision Control for safe starts. 1.9 ft-lbs of impact energy handles up to 1-inch diameter holes in concrete. Kit includes CORE18V 4.0 Ah battery and charger.",
+    "category": "Power Tools",
+    "subcategory": "Rotary Hammers",
+    "brand": "Bosch",
+    "price": 329.00,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "impact_energy": "1.9 ft-lbs",
+      "chuck": "SDS-Plus",
+      "max_drill_diameter": "1 in concrete",
+      "kickback_control": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["rotary hammer", "cordless", "SDS-Plus", "concrete drilling"]
+  },
+  {
+    "sku": "MRO-10124",
+    "name": "Milwaukee M18 FUEL 6-1/2 Inch Circular Saw with Track Saw Adapter",
+    "description": "Compact circular saw with track-compatible base plate for precision straight cuts. 5,000 RPM with a 6-1/2 inch blade provides clean cuts in plywood and hardwood. Rafter hook and integrated dust port connect to vacuum systems.",
+    "category": "Power Tools",
+    "subcategory": "Circular Saws",
+    "brand": "Milwaukee",
+    "price": 189.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "blade_size": "6.5 in",
+      "max_rpm": 5000,
+      "bevel_capacity": "50°",
+      "track_compatible": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["circular saw", "track saw", "compact", "cordless"]
+  },
+  {
+    "sku": "MRO-10125",
+    "name": "Chicago Pneumatic CP7748 1/2-Inch Composite Air Impact Wrench",
+    "description": "Lightweight composite housing air impact wrench with 920 ft-lbs max torque. Twin-clutch mechanism provides smooth power delivery with low vibration. Progressive trigger allows feather-start for precise lug nut and bolt tightening.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "Chicago Pneumatic",
+    "price": 199.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "drive_size": "1/2 in",
+      "max_torque": "920 ft-lbs",
+      "weight": "4.1 lbs",
+      "housing": "Composite",
+      "power_source": "Pneumatic"
+    },
+    "safety_sheet_id": null,
+    "tags": ["air impact wrench", "composite", "pneumatic", "lightweight"]
+  },
+  {
+    "sku": "MRO-10126",
+    "name": "Dremel 4300-5/40 High-Performance Rotary Tool Kit",
+    "description": "Variable-speed rotary tool from 5,000 to 35,000 RPM with three-jaw chuck accepting all Dremel accessory shank sizes. Pivot light and separate on/off switch improve precision control. Kit includes 5 attachments and 40 accessories for carving, engraving, and polishing.",
+    "category": "Power Tools",
+    "subcategory": "Die Grinders",
+    "brand": "Dremel",
+    "price": 99.00,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "power": "1.8 Amp",
+      "speed_range": "5,000-35,000 RPM",
+      "chuck": "Three-Jaw",
+      "attachments_included": 5,
+      "accessories_included": 40
+    },
+    "safety_sheet_id": null,
+    "tags": ["rotary tool", "engraving", "carving", "polishing"]
+  },
+  {
+    "sku": "MRO-10127",
+    "name": "Steinel HL 2020 E Professional Heat Gun",
+    "description": "Professional-grade heat gun with electronic temperature control from 120°F to 1,100°F. LCD display shows real-time temperature. Memory function stores three custom temperature/airflow combinations for repeatable heat shrink, welding, and forming processes.",
+    "category": "Power Tools",
+    "subcategory": "Heat Guns",
+    "brand": "Steinel",
+    "price": 189.00,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "power": "1,500W",
+      "temp_range": "120-1,100°F",
+      "airflow_range": "4-13 CFM",
+      "display": "LCD",
+      "memory_presets": 3
+    },
+    "safety_sheet_id": null,
+    "tags": ["heat gun", "professional", "LCD", "precision temperature"]
+  },
+  {
+    "sku": "MRO-10128",
+    "name": "DeWalt DCS380B 20V MAX Reciprocating Saw",
+    "description": "Variable-speed cordless recip saw with 1-1/8 inch stroke length and 0-3,000 SPM. 4-position blade clamp allows for flush cutting against walls and floors. Pivoting adjustable shoe extends blade life and provides depth control.",
+    "category": "Power Tools",
+    "subcategory": "Reciprocating Saws",
+    "brand": "DeWalt",
+    "price": 109.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "20V MAX",
+      "stroke_length": "1.125 in",
+      "max_spm": 3000,
+      "blade_clamp": "4-Position",
+      "adjustable_shoe": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["reciprocating saw", "cordless", "flush cutting", "demolition"]
+  },
+  {
+    "sku": "MRO-10129",
+    "name": "Ryobi P237 ONE+ 18V Impact Driver",
+    "description": "Budget-friendly cordless impact driver with 1,600 in-lbs of torque for general fastening and deck building. Variable-speed trigger with 0-3,200 IPM. Compatible with Ryobi ONE+ battery system shared across 280+ tools for cost-effective versatility.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "Ryobi",
+    "price": 49.99,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "max_torque": "1,600 in-lbs",
+      "drive": "1/4 in Hex",
+      "max_ipm": 3200,
+      "battery_system": "ONE+"
+    },
+    "safety_sheet_id": null,
+    "tags": ["impact driver", "budget", "ONE+", "general purpose"]
+  },
+  {
+    "sku": "MRO-10130",
+    "name": "Milwaukee M18 FUEL Super Hawg 1/2-Inch Right Angle Drill",
+    "description": "Right angle drill with 1,550 in-lbs of torque for boring large holes through floor joists and wall studs. Anti-rotation design uses the user's body as a brace to prevent sudden kickback. 7-position clutch protects wiring and pipe during close-quarters drilling.",
+    "category": "Power Tools",
+    "subcategory": "Cordless Drills",
+    "brand": "Milwaukee",
+    "price": 329.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "max_torque": "1,550 in-lbs",
+      "chuck_size": "1/2 in",
+      "motor": "Brushless",
+      "design": "Right Angle"
+    },
+    "safety_sheet_id": null,
+    "tags": ["right angle drill", "plumbing", "electrical", "stud drilling"]
+  },
+  {
+    "sku": "MRO-10131",
+    "name": "Fein MultiMaster FMM 350 QSL Oscillating Multi-Tool",
+    "description": "Premium oscillating multi-tool with StarlockMax accessory interface for maximum torque transfer. 3.5° oscillation angle for precise interior cuts and material removal. 11,000-18,000 OPM speed range with constant-speed electronics under load.",
+    "category": "Power Tools",
+    "subcategory": "Die Grinders",
+    "brand": "Fein",
+    "price": 299.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "power": "350W",
+      "oscillation_angle": "3.5°",
+      "speed_range": "11,000-18,000 OPM",
+      "accessory_interface": "StarlockMax",
+      "power_source": "Corded"
+    },
+    "safety_sheet_id": null,
+    "tags": ["oscillating multi-tool", "Starlock", "precision", "trim"]
+  },
+  {
+    "sku": "MRO-10132",
+    "name": "DeWalt FLEXVOLT 60V MAX 7-1/4 Inch Circular Saw with Brake",
+    "description": "High-power FLEXVOLT circular saw with 5,800 RPM for cutting engineered lumber and LVL beams. Electronic brake stops blade quickly for safety. FLEXVOLT battery auto-detects tool voltage, running at 60V in this saw or 20V in other DeWalt tools.",
+    "category": "Power Tools",
+    "subcategory": "Circular Saws",
+    "brand": "DeWalt",
+    "price": 279.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "60V MAX FLEXVOLT",
+      "blade_size": "7.25 in",
+      "max_rpm": 5800,
+      "bevel_capacity": "57°",
+      "electric_brake": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["circular saw", "FLEXVOLT", "60V", "high power"]
+  },
+  {
+    "sku": "MRO-10133",
+    "name": "Milwaukee M12 Cordless 3/8-Inch Drill/Driver Kit",
+    "description": "Ultra-compact M12 drill/driver weighing only 2.0 lbs with battery, perfect for overhead work and tight spaces. 275 in-lbs of torque handles a wide range of drilling and fastening tasks. Kit includes two M12 batteries and charger.",
+    "category": "Power Tools",
+    "subcategory": "Cordless Drills",
+    "brand": "Milwaukee",
+    "price": 99.00,
+    "unit": "Kit",
+    "in_stock": true,
+    "specs": {
+      "voltage": "12V",
+      "max_torque": "275 in-lbs",
+      "chuck_size": "3/8 in",
+      "weight_with_battery": "2.0 lbs",
+      "batteries_included": 2
+    },
+    "safety_sheet_id": null,
+    "tags": ["compact drill", "M12", "lightweight", "overhead"]
+  },
+  {
+    "sku": "MRO-10134",
+    "name": "Bosch GSB18V-535C 18V EC Brushless Connected-Ready Compact Hammer Drill",
+    "description": "Bluetooth-connected hammer drill trackable via Bosch Toolbox app for inventory management and custom settings. KickBack Control sensor shuts off motor upon sudden tool rotation. 535 in-lbs max torque in a compact 7-inch head length.",
+    "category": "Power Tools",
+    "subcategory": "Cordless Drills",
+    "brand": "Bosch",
+    "price": 149.00,
+    "unit": "Bare Tool",
+    "in_stock": true,
+    "specs": {
+      "voltage": "18V",
+      "max_torque": "535 in-lbs",
+      "motor": "EC Brushless",
+      "bluetooth": true,
+      "kickback_control": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["hammer drill", "connected", "Bluetooth", "compact"]
+  },
+  {
+    "sku": "MRO-10135",
+    "name": "Snap-on CT9100 18V MonsterLithium 3/4-Inch Impact Wrench",
+    "description": "Professional-grade 3/4-inch drive impact wrench with 1,200 ft-lbs of bolt breakaway torque. Dual-action trigger controls forward and reverse without a direction switch. Designed for heavy truck, fleet maintenance, and industrial bolting applications.",
+    "category": "Power Tools",
+    "subcategory": "Impact Drivers",
+    "brand": "Snap-on",
+    "price": 495.00,
+    "unit": "Bare Tool",
+    "in_stock": false,
+    "specs": {
+      "voltage": "18V",
+      "drive_size": "3/4 in",
+      "max_torque": "1,200 ft-lbs breakaway",
+      "motor": "Brushless",
+      "trigger": "Dual-Action"
+    },
+    "safety_sheet_id": null,
+    "tags": ["impact wrench", "3/4 drive", "heavy duty", "fleet"]
+  },
+  {
+    "sku": "MRO-10201",
+    "name": "Honeywell FC100A1037 20x25x4 MERV 11 Pleated Air Filter",
+    "description": "High-efficiency pleated air filter with MERV 11 rating capturing dust, pollen, mold spores, and pet dander. 4-inch depth provides greater surface area and longer service life than 1-inch filters. Compatible with Honeywell F100 media air cleaners.",
+    "category": "HVAC",
+    "subcategory": "Air Filters",
+    "brand": "Honeywell",
+    "price": 29.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "dimensions": "20\" x 25\" x 4\"",
+      "merv_rating": 11,
+      "material": "Synthetic Pleated Media",
+      "change_interval": "6-12 months",
+      "max_temp": "180°F"
+    },
+    "safety_sheet_id": null,
+    "tags": ["air filter", "MERV 11", "pleated", "media filter"]
+  },
+  {
+    "sku": "MRO-10202",
+    "name": "Filtrete 16x25x1 MPR 1500 Allergen Filter - 4 Pack",
+    "description": "Premium 1-inch HVAC filter with MPR 1500 rating (MERV 12 equivalent) for capturing bacteria, virus carriers, and smoke particles. Electrostatic technology attracts and captures particles from passing air. Replace every 90 days for optimal air quality.",
+    "category": "HVAC",
+    "subcategory": "Air Filters",
+    "brand": "3M Filtrete",
+    "price": 54.99,
+    "unit": "Pack of 4",
+    "in_stock": true,
+    "specs": {
+      "dimensions": "16\" x 25\" x 1\"",
+      "mpr_rating": 1500,
+      "material": "Electrostatically Charged Fibers",
+      "change_interval": "90 days",
+      "pack_quantity": 4
+    },
+    "safety_sheet_id": "SDS-211",
+    "tags": ["air filter", "allergen", "Filtrete", "1-inch"]
+  },
+  {
+    "sku": "MRO-10203",
+    "name": "Honeywell Home T6 Pro Programmable Thermostat - TH6220U2000",
+    "description": "Multi-stage programmable thermostat compatible with conventional, heat pump, and dual-fuel systems. Large backlit display with flexible scheduling up to 7-day programming. Easy-change battery door and push-terminal wiring for straightforward installation.",
+    "category": "HVAC",
+    "subcategory": "Thermostats",
+    "brand": "Honeywell",
+    "price": 59.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "stages": "Up to 2H/2C Heat Pump or 2H/2C Conv.",
+      "power": "Battery or Hardwired",
+      "display": "Backlit LCD",
+      "programmable": "7-Day",
+      "compatibility": "Conventional, Heat Pump, Dual Fuel"
+    },
+    "safety_sheet_id": null,
+    "tags": ["thermostat", "programmable", "multi-stage", "heat pump"]
+  },
+  {
+    "sku": "MRO-10204",
+    "name": "ecobee SmartThermostat with Voice Control",
+    "description": "Wi-Fi smart thermostat with built-in Alexa voice control and room sensor for balanced whole-home comfort. Occupancy detection adjusts temperature when rooms are unoccupied to save up to 26% on heating and cooling. Compatible with most HVAC systems including heat pumps.",
+    "category": "HVAC",
+    "subcategory": "Thermostats",
+    "brand": "ecobee",
+    "price": 219.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "connectivity": "Wi-Fi, Bluetooth",
+      "voice_assistant": "Alexa Built-In",
+      "sensors_included": 1,
+      "compatibility": "Most 24V HVAC Systems",
+      "energy_star": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["smart thermostat", "Wi-Fi", "Alexa", "energy saving"]
+  },
+  {
+    "sku": "MRO-10205",
+    "name": "Nashua 324A HVAC Premium Foil Tape - 2.5 Inch x 60 Yards",
+    "description": "UL 181A-P listed aluminum foil tape for sealing rigid fiberglass duct board joints and seams. Acrylic adhesive withstands temperatures from -20°F to 300°F. Printed with UL listing information for code compliance on commercial HVAC installations.",
+    "category": "HVAC",
+    "subcategory": "Duct Tape",
+    "brand": "Nashua",
+    "price": 14.99,
+    "unit": "Roll",
+    "in_stock": true,
+    "specs": {
+      "width": "2.5 in",
+      "length": "60 yards",
+      "material": "Aluminum Foil",
+      "adhesive": "Acrylic",
+      "temp_range": "-20°F to 300°F"
+    },
+    "safety_sheet_id": "SDS-212",
+    "tags": ["foil tape", "duct sealing", "HVAC tape", "UL listed"]
+  },
+  {
+    "sku": "MRO-10206",
+    "name": "Polyken 339 UL Premium HVAC Duct Tape - Silver",
+    "description": "Cold-weather HVAC duct tape rated for use down to 0°F application temperature. Aggressive rubber adhesive bonds to galvanized steel, aluminum, and flexible duct surfaces. UL 181B-FX listed for use on flex duct connections and repairs.",
+    "category": "HVAC",
+    "subcategory": "Duct Tape",
+    "brand": "Polyken",
+    "price": 11.49,
+    "unit": "Roll",
+    "in_stock": true,
+    "specs": {
+      "width": "2 in",
+      "length": "120 yards",
+      "material": "Polyethylene Film / Cloth",
+      "adhesive": "Rubber",
+      "ul_listing": "UL 181B-FX"
+    },
+    "safety_sheet_id": "SDS-213",
+    "tags": ["duct tape", "HVAC", "cold weather", "flex duct"]
+  },
+  {
+    "sku": "MRO-10207",
+    "name": "Chemours Opteon XP10 (R-513A) Refrigerant - 25 lb Cylinder",
+    "description": "Next-generation low-GWP refrigerant designed as a drop-in replacement for R-134a in medium-temperature commercial refrigeration and chillers. Non-flammable A1 safety classification with 56% lower global warming potential. Requires recovery and recycling per EPA Section 608.",
+    "category": "HVAC",
+    "subcategory": "Refrigerant",
+    "brand": "Chemours",
+    "price": 289.00,
+    "unit": "25 lb Cylinder",
+    "in_stock": true,
+    "specs": {
+      "refrigerant_type": "R-513A",
+      "gwp": 631,
+      "safety_class": "A1 (Non-Flammable)",
+      "replaces": "R-134a",
+      "cylinder_size": "25 lbs"
+    },
+    "safety_sheet_id": "SDS-201",
+    "tags": ["refrigerant", "R-513A", "low GWP", "chiller"]
+  },
+  {
+    "sku": "MRO-10208",
+    "name": "National Refrigerants R-410A Refrigerant - 25 lb Cylinder",
+    "description": "HFC blend refrigerant used in residential and light commercial air conditioning systems operating at higher pressures than R-22. Requires specialized gauges and recovery equipment rated for R-410A pressures. EPA Section 608 certification required for purchase and handling.",
+    "category": "HVAC",
+    "subcategory": "Refrigerant",
+    "brand": "National Refrigerants",
+    "price": 149.99,
+    "unit": "25 lb Cylinder",
+    "in_stock": true,
+    "specs": {
+      "refrigerant_type": "R-410A",
+      "gwp": 2088,
+      "safety_class": "A1 (Non-Flammable)",
+      "operating_pressure": "Higher than R-22",
+      "cylinder_size": "25 lbs"
+    },
+    "safety_sheet_id": "SDS-209",
+    "tags": ["refrigerant", "R-410A", "air conditioning", "residential"]
+  },
+  {
+    "sku": "MRO-10209",
+    "name": "Nu-Calgon 4050-08 IceSolv Ice Machine Cleaner - 16 oz",
+    "description": "Nickel-safe ice machine cleaner that removes lime, scale, and mineral deposits from evaporator plates and water systems. Phosphate-free formula approved for use in Manitowoc, Hoshizaki, and Scotsman machines. Biodegradable and food-safe when used as directed.",
+    "category": "HVAC",
+    "subcategory": "Compressor Oil",
+    "brand": "Nu-Calgon",
+    "price": 12.99,
+    "unit": "16 oz Bottle",
+    "in_stock": true,
+    "specs": {
+      "volume": "16 oz",
+      "type": "Acid Cleaner",
+      "nickel_safe": true,
+      "phosphate_free": true,
+      "biodegradable": true
+    },
+    "safety_sheet_id": "SDS-203",
+    "tags": ["ice machine cleaner", "descaler", "scale remover", "food safe"]
+  },
+  {
+    "sku": "MRO-10210",
+    "name": "CPI Engineering FVC 68D POE Compressor Oil - 1 Gallon",
+    "description": "Polyol ester (POE) refrigeration compressor oil compatible with HFC refrigerants including R-134a, R-404A, and R-410A. ISO 68 viscosity grade for medium and low-temperature commercial refrigeration compressors. Low moisture absorption prevents acid formation in sealed systems.",
+    "category": "HVAC",
+    "subcategory": "Compressor Oil",
+    "brand": "CPI Engineering",
+    "price": 44.99,
+    "unit": "1 Gallon",
+    "in_stock": true,
+    "specs": {
+      "type": "Polyol Ester (POE)",
+      "viscosity_grade": "ISO 68",
+      "compatibility": "R-134a, R-404A, R-410A",
+      "volume": "1 gallon",
+      "pour_point": "-44°F"
+    },
+    "safety_sheet_id": "SDS-210",
+    "tags": ["compressor oil", "POE", "refrigeration", "lubricant"]
+  },
+  {
+    "sku": "MRO-10211",
+    "name": "US Motors 1860 Condenser Fan Motor - 1/4 HP",
+    "description": "Permanent split capacitor condenser fan motor for residential and light commercial air conditioning units. Reversible rotation and universal mounting bracket fit most condenser fan applications. Continuous duty rated with sealed ball bearings for long service life.",
+    "category": "HVAC",
+    "subcategory": "Blower Motors",
+    "brand": "US Motors",
+    "price": 89.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/4 HP",
+      "voltage": "208-230V / 60 Hz",
+      "rpm": 1075,
+      "shaft_diameter": "1/2 in",
+      "mounting": "48Y Frame"
+    },
+    "safety_sheet_id": null,
+    "tags": ["condenser fan motor", "AC motor", "HVAC motor", "replacement"]
+  },
+  {
+    "sku": "MRO-10212",
+    "name": "Genteq Evergreen EM ECM Direct-Drive Blower Motor - 1/2 HP",
+    "description": "Electronically commutated motor (ECM) replacement for furnace blower applications. Factory-programmed for 14 common airflow profiles; DIP switches select the desired profile on installation. Reduces blower energy consumption by up to 80% compared to standard PSC motors.",
+    "category": "HVAC",
+    "subcategory": "Blower Motors",
+    "brand": "Genteq",
+    "price": 249.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/2 HP",
+      "voltage": "120/240V",
+      "motor_type": "ECM",
+      "airflow_profiles": 14,
+      "shaft_diameter": "1/2 in"
+    },
+    "safety_sheet_id": null,
+    "tags": ["blower motor", "ECM", "furnace motor", "energy efficient"]
+  },
+  {
+    "sku": "MRO-10213",
+    "name": "Little Giant VCMA-20ULS 1/30 HP Condensate Removal Pump",
+    "description": "Automatic condensate pump with safety switch that shuts off HVAC system if reservoir overflows. 1/30 HP motor lifts condensate up to 20 feet vertical for flexible routing. Ideal for high-efficiency furnaces, air conditioners, and dehumidifiers.",
+    "category": "HVAC",
+    "subcategory": "Condensate Pumps",
+    "brand": "Little Giant",
+    "price": 54.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/30 HP",
+      "max_lift": "20 ft",
+      "voltage": "115V / 60 Hz",
+      "safety_switch": true,
+      "tank_capacity": "1.5 gallon"
+    },
+    "safety_sheet_id": null,
+    "tags": ["condensate pump", "safety switch", "HVAC pump", "automatic"]
+  },
+  {
+    "sku": "MRO-10214",
+    "name": "DiversiTech IQP-120 ClearVue Condensate Pump",
+    "description": "Low-profile condensate pump designed for mini-split and ductless installations where space is limited. Built-in check valve prevents backflow during off cycles. Clear reservoir allows visual inspection of pump operation and water level without disassembly.",
+    "category": "HVAC",
+    "subcategory": "Condensate Pumps",
+    "brand": "DiversiTech",
+    "price": 79.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "max_lift": "20 ft",
+      "voltage": "120V",
+      "tank_material": "Clear Polycarbonate",
+      "check_valve": true,
+      "noise_level": "< 26 dB"
+    },
+    "safety_sheet_id": null,
+    "tags": ["condensate pump", "mini-split", "low profile", "clear tank"]
+  },
+  {
+    "sku": "MRO-10215",
+    "name": "Danfoss TEX 2 Thermostatic Expansion Valve - R-410A",
+    "description": "Externally equalized thermostatic expansion valve for residential and light commercial R-410A air conditioning systems. Stainless steel construction resists corrosion from moisture in the refrigerant circuit. Adjustable superheat setting for precise evaporator control.",
+    "category": "HVAC",
+    "subcategory": "Expansion Valves",
+    "brand": "Danfoss",
+    "price": 64.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Thermostatic (TEV/TXV)",
+      "refrigerant": "R-410A",
+      "capacity_range": "1.5-5 tons",
+      "equalization": "External",
+      "material": "Stainless Steel"
+    },
+    "safety_sheet_id": null,
+    "tags": ["expansion valve", "TXV", "R-410A", "metering device"]
+  },
+  {
+    "sku": "MRO-10216",
+    "name": "Sporlan EBSE-5-C Electronic Expansion Valve",
+    "description": "Stepper-motor-driven electronic expansion valve for precise superheat control in variable-capacity commercial HVAC systems. 0-100% modulation range enables efficient part-load operation. Controller-agnostic design works with most building automation systems.",
+    "category": "HVAC",
+    "subcategory": "Expansion Valves",
+    "brand": "Sporlan",
+    "price": 189.00,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "type": "Electronic (EEV)",
+      "capacity_range": "5 tons nominal",
+      "motor": "Stepper",
+      "modulation": "0-100%",
+      "signal_input": "Pulse / RS-485"
+    },
+    "safety_sheet_id": null,
+    "tags": ["electronic expansion valve", "EEV", "superheat control", "commercial"]
+  },
+  {
+    "sku": "MRO-10217",
+    "name": "Carrier TP-PRH01-A Cor Wi-Fi Programmable Thermostat",
+    "description": "Carrier-branded Wi-Fi thermostat with 3.5-inch full-color touchscreen and energy reports. Compatible with Carrier Infinity and conventional systems. Remote access via Carrier Home app allows scheduling and temperature adjustments from anywhere.",
+    "category": "HVAC",
+    "subcategory": "Thermostats",
+    "brand": "Carrier",
+    "price": 179.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "connectivity": "Wi-Fi",
+      "display": "3.5\" Color Touchscreen",
+      "compatibility": "Infinity / Conventional",
+      "app": "Carrier Home",
+      "humidity_control": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["Wi-Fi thermostat", "Carrier", "touchscreen", "smart home"]
+  },
+  {
+    "sku": "MRO-10218",
+    "name": "Flanders NaturalAire Standard 20x20x1 MERV 8 Air Filter - 12 Pack",
+    "description": "Economy-grade pleated air filter for residential HVAC systems capturing common household dust, lint, and pollen. MERV 8 rating suitable for homes without special air quality needs. Electrostatically charged media enhances particle capture without restricting airflow.",
+    "category": "HVAC",
+    "subcategory": "Air Filters",
+    "brand": "Flanders",
+    "price": 39.99,
+    "unit": "Pack of 12",
+    "in_stock": true,
+    "specs": {
+      "dimensions": "20\" x 20\" x 1\"",
+      "merv_rating": 8,
+      "material": "Pleated Synthetic",
+      "change_interval": "30-90 days",
+      "pack_quantity": 12
+    },
+    "safety_sheet_id": null,
+    "tags": ["air filter", "MERV 8", "economy", "residential"]
+  },
+  {
+    "sku": "MRO-10219",
+    "name": "Hardcast Foil-Grip 1402 Duct Sealant - 1 Gallon",
+    "description": "Fiber-reinforced water-based duct sealant for sealing longitudinal seams, joints, and connections on sheet metal and fibrous glass ductwork. UL 181A-M and 181B-M listed. Applies with brush, glove, or caulking gun and remains flexible after curing.",
+    "category": "HVAC",
+    "subcategory": "Duct Tape",
+    "brand": "Hardcast",
+    "price": 24.99,
+    "unit": "1 Gallon",
+    "in_stock": true,
+    "specs": {
+      "type": "Duct Sealant/Mastic",
+      "volume": "1 gallon",
+      "color": "Gray",
+      "ul_listing": "UL 181A-M, 181B-M",
+      "application": "Brush, Glove, or Caulk Gun"
+    },
+    "safety_sheet_id": "SDS-205",
+    "tags": ["duct sealant", "mastic", "duct sealing", "UL listed"]
+  },
+  {
+    "sku": "MRO-10220",
+    "name": "Trane XR80 Replacement Ignitor - Hot Surface",
+    "description": "Silicon nitride hot surface ignitor compatible with Trane XR80 and XE80 series furnaces. Direct OEM replacement with molex connector for plug-and-play installation. Rated for 100,000+ ignition cycles for reliable cold-weather furnace starts.",
+    "category": "HVAC",
+    "subcategory": "Blower Motors",
+    "brand": "Trane",
+    "price": 32.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Hot Surface Ignitor",
+      "material": "Silicon Nitride",
+      "voltage": "120V",
+      "connector": "Molex",
+      "cycle_rating": "100,000+"
+    },
+    "safety_sheet_id": null,
+    "tags": ["furnace ignitor", "hot surface", "Trane", "replacement"]
+  },
+  {
+    "sku": "MRO-10221",
+    "name": "Honeywell S8610U Universal Intermittent Pilot Module",
+    "description": "Universal replacement intermittent pilot control module for gas-fired HVAC equipment. Provides 100% gas shutoff pilot ignition sequence with flame supervision. Configurable for various burner and pilot gas valve combinations using DIP switch settings.",
+    "category": "HVAC",
+    "subcategory": "Blower Motors",
+    "brand": "Honeywell",
+    "price": 99.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Intermittent Pilot Module",
+      "voltage": "24V",
+      "gas_type": "Natural Gas / LP",
+      "flame_sensing": "Rectification",
+      "lockout_timing": "Configurable"
+    },
+    "safety_sheet_id": null,
+    "tags": ["pilot module", "ignition control", "gas furnace", "universal"]
+  },
+  {
+    "sku": "MRO-10222",
+    "name": "Yellow Jacket 49968 Titan 4-Valve Manifold Gauge Set",
+    "description": "Professional HVAC manifold gauge set with liquid-filled gauges and 4-valve design for simultaneous recovery, evacuation, and charging. 60-inch hoses with ball-valve fittings reduce refrigerant loss during connections. Suitable for R-22, R-134a, R-404A, and R-410A.",
+    "category": "HVAC",
+    "subcategory": "Refrigerant",
+    "brand": "Yellow Jacket",
+    "price": 329.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "4-Valve Manifold",
+      "gauges": "Liquid-Filled",
+      "hose_length": "60 in",
+      "refrigerants": "R-22, R-134a, R-404A, R-410A",
+      "valve_type": "Ball Valve"
+    },
+    "safety_sheet_id": null,
+    "tags": ["manifold gauges", "HVAC tools", "refrigerant", "charging"]
+  },
+  {
+    "sku": "MRO-10223",
+    "name": "Supco SHP40250 Pressure Switch - 40/250 PSI",
+    "description": "High-pressure cutout switch for refrigeration and air conditioning compressor protection. Opens circuit at 250 PSI and resets at 40 PSI to prevent compressor damage from excessive discharge pressure. 1/4-inch SAE flare connection for easy installation.",
+    "category": "HVAC",
+    "subcategory": "Compressor Oil",
+    "brand": "Supco",
+    "price": 19.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "High Pressure Cutout",
+      "cut_out": "250 PSI",
+      "cut_in": "40 PSI",
+      "connection": "1/4 in SAE Flare",
+      "contact_rating": "10A @ 240V"
+    },
+    "safety_sheet_id": "SDS-217",
+    "tags": ["pressure switch", "compressor protection", "high pressure", "cutout"]
+  },
+  {
+    "sku": "MRO-10224",
+    "name": "Lennox X6672 Healthy Climate MERV 16 Filter - 20x25x5",
+    "description": "High-capacity box filter with MERV 16 hospital-grade filtration for Lennox Healthy Climate air cleaners. Captures 95% of particles 0.3-1.0 microns including bacteria and smoke. Genuine OEM media ensures proper fit and seal in PCO and PureAir systems.",
+    "category": "HVAC",
+    "subcategory": "Air Filters",
+    "brand": "Lennox",
+    "price": 79.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "dimensions": "20\" x 25\" x 5\"",
+      "merv_rating": 16,
+      "material": "Synthetic Media",
+      "change_interval": "9-12 months",
+      "compatibility": "Lennox Healthy Climate PCO/PureAir"
+    },
+    "safety_sheet_id": null,
+    "tags": ["air filter", "MERV 16", "Lennox", "hospital grade"]
+  },
+  {
+    "sku": "MRO-10225",
+    "name": "Emerson 1F85U-42WF Sensi Wi-Fi Smart Thermostat",
+    "description": "DIY-friendly Wi-Fi thermostat with straightforward guided installation that works without a C-wire in most systems. Geofencing and flexible scheduling adjust temperature based on occupancy patterns. Smart alerts notify when filter changes and extreme temperatures are detected.",
+    "category": "HVAC",
+    "subcategory": "Thermostats",
+    "brand": "Emerson",
+    "price": 129.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "connectivity": "Wi-Fi",
+      "c_wire_required": false,
+      "compatibility": "Most HVAC Systems",
+      "geofencing": true,
+      "energy_star": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["smart thermostat", "Wi-Fi", "Sensi", "no C-wire"]
+  },
+  {
+    "sku": "MRO-10226",
+    "name": "Refrigeration Technologies RT200R Nylog Blue Gasket/Thread Sealant",
+    "description": "Synthetic refrigerant-compatible thread sealant for flare fittings, O-rings, and gasket surfaces in HVAC/R systems. Remains pliable and does not harden or shrink, allowing easy disassembly for service. Safe for all refrigerants including R-410A and R-290.",
+    "category": "HVAC",
+    "subcategory": "Compressor Oil",
+    "brand": "Refrigeration Technologies",
+    "price": 9.99,
+    "unit": "1 oz Tube",
+    "in_stock": true,
+    "specs": {
+      "type": "Thread Sealant / Gasket Maker",
+      "volume": "1 oz",
+      "color": "Blue",
+      "compatibility": "All Refrigerants",
+      "temp_range": "-70°F to 400°F"
+    },
+    "safety_sheet_id": "SDS-206",
+    "tags": ["thread sealant", "Nylog", "refrigeration", "O-ring"]
+  },
+  {
+    "sku": "MRO-10227",
+    "name": "Mars 10589 Condenser Fan Motor - 1/3 HP Multi-Horsepower",
+    "description": "Multi-horsepower condenser fan motor with selectable 1/6, 1/5, 1/4, and 1/3 HP settings for broad replacement coverage. Permanently lubricated ball bearings and All-Weather protection for outdoor exposure. 6-inch lead wires with color-coded connections.",
+    "category": "HVAC",
+    "subcategory": "Blower Motors",
+    "brand": "Mars Motors",
+    "price": 119.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/6 to 1/3 HP",
+      "voltage": "208-230V",
+      "rpm": 1075,
+      "rotation": "Reversible",
+      "bearings": "Ball Bearing"
+    },
+    "safety_sheet_id": null,
+    "tags": ["condenser motor", "multi-HP", "replacement", "universal"]
+  },
+  {
+    "sku": "MRO-10228",
+    "name": "Emerson 590-0531 Copeland Scroll Compressor - 2 Ton R-410A",
+    "description": "Copeland Scroll residential compressor designed for R-410A split-system air conditioners and heat pumps. Compliance scroll design provides superior efficiency and reduced sound levels. Internal pressure relief and high-pressure cutout for overload protection.",
+    "category": "HVAC",
+    "subcategory": "Compressor Oil",
+    "brand": "Emerson Copeland",
+    "price": 489.00,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "type": "Scroll Compressor",
+      "capacity": "2 Ton (24,000 BTU/hr)",
+      "refrigerant": "R-410A",
+      "voltage": "208-230V / 1Ph",
+      "seer_rating": "Up to 16"
+    },
+    "safety_sheet_id": "SDS-214",
+    "tags": ["scroll compressor", "Copeland", "R-410A", "2 ton"]
+  },
+  {
+    "sku": "MRO-10229",
+    "name": "Aprilaire 600 Whole-House Bypass Humidifier",
+    "description": "Bypass humidifier for forced-air HVAC systems covering homes up to 4,000 sq ft. Digital controller with outdoor temperature sensor auto-adjusts humidity to prevent window condensation. Evaporative water panel eliminates white dust associated with ultrasonic humidifiers.",
+    "category": "HVAC",
+    "subcategory": "Air Filters",
+    "brand": "Aprilaire",
+    "price": 169.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Bypass Humidifier",
+      "coverage": "4,000 sq ft",
+      "output": "0.7 gallons/hr",
+      "control": "Digital with Outdoor Sensor",
+      "water_panel": "#35 Evaporative"
+    },
+    "safety_sheet_id": "SDS-216",
+    "tags": ["humidifier", "whole house", "bypass", "indoor air quality"]
+  },
+  {
+    "sku": "MRO-10230",
+    "name": "Fieldpiece SM480V Full-Featured Digital Manifold with Micron Gauge",
+    "description": "Wireless digital manifold with built-in micron gauge and superheat/subcooling calculations. Connects to Fieldpiece Job Link app for remote monitoring and report generation. Integrated vacuum sensor eliminates need for separate vacuum gauge during system evacuation.",
+    "category": "HVAC",
+    "subcategory": "Refrigerant",
+    "brand": "Fieldpiece",
+    "price": 449.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Digital Manifold",
+      "wireless": "Job Link Bluetooth",
+      "vacuum_range": "0-25,000 microns",
+      "pressure_range": "0-800 PSI",
+      "refrigerants": "60+ preloaded"
+    },
+    "safety_sheet_id": null,
+    "tags": ["digital manifold", "micron gauge", "HVAC diagnostic", "Bluetooth"]
+  },
+  {
+    "sku": "MRO-10231",
+    "name": "White-Rodgers 1F95-1280 Emerson Blue Touchscreen Thermostat",
+    "description": "Universal touchscreen thermostat with 12-inch color display and automatic changeover between heating and cooling. Compatible with conventional, heat pump, and multi-stage systems up to 3H/2C. Built-in humidity sensing with dehumidification control for comfort management.",
+    "category": "HVAC",
+    "subcategory": "Thermostats",
+    "brand": "White-Rodgers",
+    "price": 149.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "display": "12\" Color Touchscreen",
+      "stages": "Up to 3H/2C",
+      "humidity_sensing": true,
+      "programmable": "7-Day",
+      "compatibility": "Conventional, Heat Pump"
+    },
+    "safety_sheet_id": null,
+    "tags": ["touchscreen thermostat", "universal", "humidity", "multi-stage"]
+  },
+  {
+    "sku": "MRO-10232",
+    "name": "Rectorseal Nokorode Regular Paste Flux - 1.7 oz",
+    "description": "Lead-free soldering paste flux for copper pipe and fitting joints in HVAC refrigerant and water piping systems. Meets ASTM B813 standard for potable water plumbing. Water-soluble residue washes away easily after soldering for clean joint appearance.",
+    "category": "HVAC",
+    "subcategory": "Expansion Valves",
+    "brand": "Rectorseal",
+    "price": 4.49,
+    "unit": "1.7 oz Tin",
+    "in_stock": true,
+    "specs": {
+      "type": "Soldering Paste Flux",
+      "volume": "1.7 oz",
+      "lead_free": true,
+      "standard": "ASTM B813",
+      "application": "Copper Pipe Soldering"
+    },
+    "safety_sheet_id": "SDS-207",
+    "tags": ["solder flux", "copper pipe", "lead free", "HVAC brazing"]
+  },
+  {
+    "sku": "MRO-10233",
+    "name": "Honeywell V8043F1036 Zone Valve - 3/4 Inch Sweat",
+    "description": "Motorized zone valve for hydronic heating systems with 3/4-inch sweat connections. End switch provides signal to circulator pump when zone calls for heat. 24V powerhead with manual opening lever for emergency operation or system bleed.",
+    "category": "HVAC",
+    "subcategory": "Expansion Valves",
+    "brand": "Honeywell",
+    "price": 69.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "connection": "Sweat",
+      "voltage": "24V",
+      "end_switch": true,
+      "manual_override": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["zone valve", "hydronic", "boiler", "heating"]
+  },
+  {
+    "sku": "MRO-10234",
+    "name": "RectorSeal AC Leak Freeze Nano R - 1.5 oz",
+    "description": "Single-use refrigerant leak sealant for small leaks in residential AC systems up to 5 tons. Nano-particle formula seals leaks up to 0.06 inches at joints, fittings, and pinhole corrosion points. Compatible with all common refrigerants and compressor oils.",
+    "category": "HVAC",
+    "subcategory": "Refrigerant",
+    "brand": "RectorSeal",
+    "price": 27.99,
+    "unit": "1.5 oz Can",
+    "in_stock": true,
+    "specs": {
+      "type": "Leak Sealant",
+      "capacity_rating": "Up to 5 tons",
+      "seal_size": "Up to 0.06 in",
+      "refrigerant_compatible": "All Common Types",
+      "single_use": true
+    },
+    "safety_sheet_id": "SDS-215",
+    "tags": ["leak sealant", "AC repair", "refrigerant leak", "nano"]
+  },
+  {
+    "sku": "MRO-10235",
+    "name": "Supco RCO410 Run Capacitor Overload Kit",
+    "description": "Universal compressor hard-start kit for 1/4 to 1/3 HP compressors that eliminates hard starting and relay chatter. Solid-state relay with PTC thermistor provides reliable start boost without mechanical contacts. Easy 3-wire installation on run capacitor terminals.",
+    "category": "HVAC",
+    "subcategory": "Condensate Pumps",
+    "brand": "Supco",
+    "price": 14.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Hard Start Kit",
+      "hp_range": "1/4 to 1/3 HP",
+      "start_assist_type": "PTC Thermistor",
+      "wires": 3,
+      "voltage": "115V"
+    },
+    "safety_sheet_id": null,
+    "tags": ["hard start kit", "compressor start", "PTC relay", "HVAC repair"]
+  },
+  {
+    "sku": "MRO-10301",
+    "name": "Watts LF600 Lead-Free Brass Ball Valve - 3/4 Inch",
+    "description": "Full-port lead-free brass ball valve with forged body and chrome-plated brass ball for potable water systems. Blowout-proof stem design prevents stem ejection under pressure. Quarter-turn lever handle with visual position indicator for quick on/off operation.",
+    "category": "Plumbing",
+    "subcategory": "Ball Valves",
+    "brand": "Watts",
+    "price": 18.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "material": "Lead-Free Brass",
+      "port": "Full Port",
+      "connection": "Threaded (FIP x FIP)",
+      "pressure_rating": "600 WOG"
+    },
+    "safety_sheet_id": null,
+    "tags": ["ball valve", "brass", "lead-free", "potable water"]
+  },
+  {
+    "sku": "MRO-10302",
+    "name": "Apollo 70-100 Series Bronze Ball Valve - 1 Inch",
+    "description": "Commercial-grade bronze ball valve with PTFE seats and stainless steel trim for steam, water, and oil service. Locking handle with anti-tamper option for critical shutoff points. Full-port design minimizes pressure drop in piping systems.",
+    "category": "Plumbing",
+    "subcategory": "Ball Valves",
+    "brand": "Apollo Valves",
+    "price": 32.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "1 in",
+      "material": "Bronze",
+      "seat": "PTFE",
+      "connection": "Threaded (NPT)",
+      "pressure_rating": "600 WOG"
+    },
+    "safety_sheet_id": null,
+    "tags": ["ball valve", "bronze", "commercial", "steam service"]
+  },
+  {
+    "sku": "MRO-10303",
+    "name": "Smith-Cooper 8501 Cast Iron Gate Valve - 2 Inch Flanged",
+    "description": "Class 125 cast iron gate valve with flanged ends for commercial water and HVAC piping systems. Non-rising stem design for installations with limited overhead space. Bronze-trimmed wedge disc provides reliable bubble-tight shutoff.",
+    "category": "Plumbing",
+    "subcategory": "Gate Valves",
+    "brand": "Smith-Cooper",
+    "price": 89.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "2 in",
+      "material": "Cast Iron",
+      "connection": "Flanged (Class 125)",
+      "stem_type": "Non-Rising",
+      "trim": "Bronze"
+    },
+    "safety_sheet_id": null,
+    "tags": ["gate valve", "cast iron", "flanged", "commercial"]
+  },
+  {
+    "sku": "MRO-10304",
+    "name": "Nibco T-113-LF Lead-Free Bronze Gate Valve - 3/4 Inch",
+    "description": "Lead-free bronze gate valve with rising stem for visual position indication in potable water distribution systems. Meets NSF/ANSI 61 and 372 for drinking water contact. Union bonnet design allows in-line maintenance without removing valve from piping.",
+    "category": "Plumbing",
+    "subcategory": "Gate Valves",
+    "brand": "NIBCO",
+    "price": 24.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "material": "Lead-Free Bronze",
+      "connection": "Threaded (NPT)",
+      "stem_type": "Rising",
+      "standard": "NSF/ANSI 61, 372"
+    },
+    "safety_sheet_id": null,
+    "tags": ["gate valve", "bronze", "lead-free", "potable water"]
+  },
+  {
+    "sku": "MRO-10305",
+    "name": "Charlotte Pipe 3/4 Inch PVC Schedule 40 Tee Fitting",
+    "description": "Schedule 40 PVC tee fitting for cold water supply and irrigation branch connections. Socket (slip) ends accept standard Schedule 40 pipe with solvent cement. NSF/ANSI 14 and 61 listed for potable water and pressure applications up to 480 PSI at 73°F.",
+    "category": "Plumbing",
+    "subcategory": "PVC Fittings",
+    "brand": "Charlotte Pipe",
+    "price": 1.89,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "type": "Tee",
+      "schedule": "40",
+      "connection": "Socket (Slip)",
+      "pressure_rating": "480 PSI @ 73°F"
+    },
+    "safety_sheet_id": null,
+    "tags": ["PVC tee", "Schedule 40", "pipe fitting", "irrigation"]
+  },
+  {
+    "sku": "MRO-10306",
+    "name": "LASCO PVC Schedule 40 Assorted Fittings Kit - 50 Piece",
+    "description": "Assorted kit of PVC Schedule 40 fittings including elbows, tees, couplings, and adapters in 1/2-inch through 1-inch sizes. Ideal for plumbing repair inventory and irrigation projects. All fittings meet ASTM D2466 for socket-type fittings.",
+    "category": "Plumbing",
+    "subcategory": "PVC Fittings",
+    "brand": "LASCO",
+    "price": 29.99,
+    "unit": "Kit of 50",
+    "in_stock": true,
+    "specs": {
+      "pieces": 50,
+      "sizes": "1/2 in, 3/4 in, 1 in",
+      "schedule": "40",
+      "types": "Elbows, Tees, Couplings, Adapters",
+      "standard": "ASTM D2466"
+    },
+    "safety_sheet_id": null,
+    "tags": ["PVC fittings", "assortment", "plumbing kit", "Schedule 40"]
+  },
+  {
+    "sku": "MRO-10307",
+    "name": "Nibco 607-2 Copper Wrot 90° Elbow - 3/4 Inch",
+    "description": "Wrought copper 90-degree elbow for soldered or brazed joints in potable water and hydronic heating systems. Meets ASME B16.22 and NSF/ANSI 61 standards. Wrot copper construction provides superior strength and ductility compared to cast fittings.",
+    "category": "Plumbing",
+    "subcategory": "Copper Fittings",
+    "brand": "NIBCO",
+    "price": 2.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "type": "90° Elbow",
+      "material": "Wrot Copper",
+      "connection": "Solder (CxC)",
+      "standard": "ASME B16.22"
+    },
+    "safety_sheet_id": null,
+    "tags": ["copper elbow", "solder fitting", "90 degree", "wrot copper"]
+  },
+  {
+    "sku": "MRO-10308",
+    "name": "Elkhart Products 1/2 Inch Copper Coupling with Stop",
+    "description": "Copper coupling with rolled stop for joining two lengths of 1/2-inch copper tube in residential and commercial water lines. Inner stop ensures proper insertion depth for consistent solder joints. UPC and cUPC listed for plumbing code compliance.",
+    "category": "Plumbing",
+    "subcategory": "Copper Fittings",
+    "brand": "Elkhart Products",
+    "price": 1.29,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "1/2 in",
+      "type": "Coupling with Stop",
+      "material": "Copper",
+      "connection": "Solder (CxC)",
+      "standard": "UPC / cUPC"
+    },
+    "safety_sheet_id": null,
+    "tags": ["copper coupling", "solder fitting", "pipe connector", "potable water"]
+  },
+  {
+    "sku": "MRO-10309",
+    "name": "Ridgid 31020 Model 14 Straight Pipe Wrench - 14 Inch",
+    "description": "Heavy-duty cast iron pipe wrench with I-beam handle for strength and leverage on 1- to 2-inch pipe. Self-cleaning threads and spring-loaded hook jaw maintain positive grip. Ductile iron housing withstands drops and impacts in field conditions.",
+    "category": "Plumbing",
+    "subcategory": "Pipe Wrenches",
+    "brand": "RIDGID",
+    "price": 42.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "length": "14 in",
+      "pipe_capacity": "1 to 2 in",
+      "material": "Cast Iron",
+      "handle": "I-Beam",
+      "jaw": "Self-Cleaning Hook"
+    },
+    "safety_sheet_id": null,
+    "tags": ["pipe wrench", "RIDGID", "plumbing tool", "heavy duty"]
+  },
+  {
+    "sku": "MRO-10310",
+    "name": "Ridgid 31030 Model 24 Aluminum Straight Pipe Wrench",
+    "description": "Lightweight aluminum pipe wrench weighing 40% less than cast iron equivalents for reduced operator fatigue. 24-inch handle provides leverage for 1-1/2 to 3-inch pipe. Replaceable hook and heel jaws extend tool life in high-use plumbing environments.",
+    "category": "Plumbing",
+    "subcategory": "Pipe Wrenches",
+    "brand": "RIDGID",
+    "price": 79.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "length": "24 in",
+      "pipe_capacity": "1.5 to 3 in",
+      "material": "Aluminum",
+      "weight": "5.0 lbs",
+      "replaceable_jaws": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["pipe wrench", "aluminum", "lightweight", "plumbing"]
+  },
+  {
+    "sku": "MRO-10311",
+    "name": "Oatey 31230 PTFE Thread Seal Tape - 1/2 Inch x 520 Inch",
+    "description": "Standard-density PTFE tape for sealing threaded pipe connections in water, air, and non-reactive gas lines. Stretches and conforms to thread profile for reliable leak prevention. Non-staining and chemically inert for use with brass, steel, and PVC fittings.",
+    "category": "Plumbing",
+    "subcategory": "Thread Sealant",
+    "brand": "Oatey",
+    "price": 2.29,
+    "unit": "Roll",
+    "in_stock": true,
+    "specs": {
+      "width": "1/2 in",
+      "length": "520 in",
+      "material": "PTFE",
+      "density": "Standard",
+      "color": "White"
+    },
+    "safety_sheet_id": "SDS-304",
+    "tags": ["PTFE tape", "thread seal", "Teflon tape", "pipe sealing"]
+  },
+  {
+    "sku": "MRO-10312",
+    "name": "Rectorseal T Plus 2 Pipe Thread Sealant - 8 oz",
+    "description": "Enriched PTFE pipe joint compound for metal and plastic threaded connections up to 10,000 PSI. Sets slowly to allow adjustment after assembly. NSF/ANSI 61 certified for potable water, natural gas, LP gas, and refrigerant piping systems.",
+    "category": "Plumbing",
+    "subcategory": "Thread Sealant",
+    "brand": "RectorSeal",
+    "price": 8.49,
+    "unit": "8 oz Can",
+    "in_stock": true,
+    "specs": {
+      "type": "PTFE Pipe Compound",
+      "volume": "8 oz",
+      "pressure_rating": "10,000 PSI",
+      "standard": "NSF/ANSI 61",
+      "applications": "Water, Gas, Refrigerant"
+    },
+    "safety_sheet_id": "SDS-305",
+    "tags": ["pipe compound", "thread sealant", "PTFE", "gas line"]
+  },
+  {
+    "sku": "MRO-10313",
+    "name": "Zoeller M53 Mighty-Mate Sump Pump - 1/3 HP",
+    "description": "Submersible sump pump with 1/3 HP motor and cast iron construction for basement and crawl space dewatering. Handles solids up to 1/2 inch diameter without clogging. Automatic float switch activates pump as water level rises in the sump basin.",
+    "category": "Plumbing",
+    "subcategory": "Sump Pumps",
+    "brand": "Zoeller",
+    "price": 169.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/3 HP",
+      "discharge": "1-1/2 in NPT",
+      "max_head": "19.5 ft",
+      "gpm_at_10ft": 43,
+      "switch_type": "Automatic Float"
+    },
+    "safety_sheet_id": "SDS-307",
+    "tags": ["sump pump", "submersible", "basement", "dewatering"]
+  },
+  {
+    "sku": "MRO-10314",
+    "name": "Wayne CDU790 1/3 HP Submersible Sump Pump",
+    "description": "Cast iron and stainless steel sump pump with top-suction design that reduces clogging from debris. Vertical float switch operates in basins as small as 11 inches in diameter. Thermally protected motor prevents burnout during extended run cycles.",
+    "category": "Plumbing",
+    "subcategory": "Sump Pumps",
+    "brand": "Wayne",
+    "price": 139.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/3 HP",
+      "discharge": "1-1/2 in",
+      "max_head": "20 ft",
+      "gpm_at_10ft": 46,
+      "top_suction": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["sump pump", "submersible", "top suction", "cast iron"]
+  },
+  {
+    "sku": "MRO-10315",
+    "name": "Reliance 9000405-045 Water Heater Element - 4500W 240V",
+    "description": "Universal screw-in water heater element with copper sheath for residential tank-style electric water heaters. 4,500-watt element at 240 volts heats water efficiently for 40- to 80-gallon tanks. Fold-back design resists scale buildup in hard water areas.",
+    "category": "Plumbing",
+    "subcategory": "Water Heater Elements",
+    "brand": "Reliance",
+    "price": 12.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "wattage": "4500W",
+      "voltage": "240V",
+      "element_type": "Screw-In",
+      "sheath": "Copper",
+      "design": "Fold-Back (Low Density)"
+    },
+    "safety_sheet_id": "SDS-306",
+    "tags": ["water heater element", "heating element", "electric", "screw-in"]
+  },
+  {
+    "sku": "MRO-10316",
+    "name": "Camco 02163 Water Heater Element - 5500W 240V",
+    "description": "High-wattage screw-in water heater element for faster recovery in high-demand residential applications. Incoloy alloy sheath resists corrosion from aggressive water chemistry. 1-inch hexagonal head fits standard water heater element wrench for easy installation.",
+    "category": "Plumbing",
+    "subcategory": "Water Heater Elements",
+    "brand": "Camco",
+    "price": 14.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "wattage": "5500W",
+      "voltage": "240V",
+      "element_type": "Screw-In",
+      "sheath": "Incoloy",
+      "hex_head": "1 in"
+    },
+    "safety_sheet_id": "SDS-308",
+    "tags": ["water heater element", "high wattage", "Incoloy", "fast recovery"]
+  },
+  {
+    "sku": "MRO-10317",
+    "name": "SharkBite 1/2 Inch Push-to-Connect Coupling",
+    "description": "Push-to-connect fitting that joins copper, CPVC, PEX, and PE-RT pipe without soldering, gluing, or crimping. Stainless steel teeth grip pipe while an O-ring provides a watertight seal. Demounting clip allows easy removal and reuse for up to 5 connections.",
+    "category": "Plumbing",
+    "subcategory": "Copper Fittings",
+    "brand": "SharkBite",
+    "price": 6.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "1/2 in",
+      "type": "Coupling",
+      "connection": "Push-to-Connect",
+      "compatible_pipe": "Copper, CPVC, PEX, PE-RT",
+      "reusable": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["push-to-connect", "SharkBite", "coupling", "no-solder"]
+  },
+  {
+    "sku": "MRO-10318",
+    "name": "Charlotte Pipe 3 Inch PVC DWV Schedule 40 Wye Fitting",
+    "description": "PVC DWV wye fitting for drain, waste, and vent piping connections at 45-degree angles. Schedule 40 wall thickness rated for above-ground and below-ground drainage. Hub connections accept standard PVC DWV solvent cement for permanent joints.",
+    "category": "Plumbing",
+    "subcategory": "PVC Fittings",
+    "brand": "Charlotte Pipe",
+    "price": 7.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3 in",
+      "type": "Wye (45°)",
+      "schedule": "40 DWV",
+      "connection": "Hub x Hub x Hub",
+      "standard": "ASTM D2665"
+    },
+    "safety_sheet_id": null,
+    "tags": ["PVC wye", "DWV", "drain fitting", "45 degree"]
+  },
+  {
+    "sku": "MRO-10319",
+    "name": "Watts LF25AUB-Z3 Pressure Reducing Valve - 3/4 Inch",
+    "description": "Lead-free brass water pressure reducing valve for residential and commercial building water service. Adjustable from 25 to 75 PSI with factory preset at 50 PSI. Union connection allows easy removal for maintenance without disturbing piping.",
+    "category": "Plumbing",
+    "subcategory": "Gate Valves",
+    "brand": "Watts",
+    "price": 54.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "material": "Lead-Free Brass",
+      "adjustable_range": "25-75 PSI",
+      "factory_preset": "50 PSI",
+      "connection": "FNPT Union x FNPT"
+    },
+    "safety_sheet_id": null,
+    "tags": ["pressure reducing valve", "PRV", "water pressure", "lead-free"]
+  },
+  {
+    "sku": "MRO-10320",
+    "name": "Oatey 30246 All-Purpose Cement for PVC/CPVC/ABS - 16 oz",
+    "description": "Medium-bodied one-step cement for joining PVC, CPVC, and ABS pipe and fittings up to 6-inch diameter. Fast-setting formula achieves handling strength in 2 minutes. Low-VOC formulation meets California SCAQMD Rule 1168 for indoor air quality compliance.",
+    "category": "Plumbing",
+    "subcategory": "Thread Sealant",
+    "brand": "Oatey",
+    "price": 9.49,
+    "unit": "16 oz Can",
+    "in_stock": true,
+    "specs": {
+      "type": "Solvent Cement",
+      "volume": "16 oz",
+      "compatible_pipe": "PVC, CPVC, ABS",
+      "max_pipe_size": "6 in",
+      "set_time": "2 min handling"
+    },
+    "safety_sheet_id": "SDS-302",
+    "tags": ["PVC cement", "solvent cement", "pipe glue", "all-purpose"]
+  },
+  {
+    "sku": "MRO-10321",
+    "name": "Sioux Chief 869-S4APK OxBox Washing Machine Outlet Box",
+    "description": "Recessed washing machine outlet box with quarter-turn ball valves and drain connection. CPVC or PEX compatible supply connections. Eliminates exposed hose bibs and reduces water damage risk from burst washing machine hoses.",
+    "category": "Plumbing",
+    "subcategory": "Ball Valves",
+    "brand": "Sioux Chief",
+    "price": 36.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "supply_connections": "1/2 in CPVC / PEX",
+      "drain": "2 in",
+      "valves": "Quarter-Turn Ball",
+      "box_material": "ABS",
+      "standard": "IPC / UPC"
+    },
+    "safety_sheet_id": null,
+    "tags": ["outlet box", "washing machine", "ball valve", "water supply"]
+  },
+  {
+    "sku": "MRO-10322",
+    "name": "Watts 009M2-QT 3/4 Inch Reduced Pressure Zone Backflow Preventer",
+    "description": "RPZ backflow preventer protecting potable water supplies from contamination in commercial and irrigation applications. Quarter-turn test cocks for fast annual inspection and testing. Lead-free bronze construction meets ASSE 1013 and CSA B64.4 standards.",
+    "category": "Plumbing",
+    "subcategory": "Ball Valves",
+    "brand": "Watts",
+    "price": 279.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "type": "RPZ Backflow Preventer",
+      "material": "Lead-Free Bronze",
+      "test_cocks": "Quarter-Turn",
+      "standard": "ASSE 1013, CSA B64.4"
+    },
+    "safety_sheet_id": null,
+    "tags": ["backflow preventer", "RPZ", "cross-connection", "potable water"]
+  },
+  {
+    "sku": "MRO-10323",
+    "name": "Weil-McLain Ultra Oil Boiler Circulator Pump - 007",
+    "description": "Bronze body circulator pump for hydronic heating boiler systems with 1-inch sweat connections. Maintenance-free design with self-lubricating bearing assembly. 3-speed selector switch allows flow adjustment for zone balancing in multi-zone systems.",
+    "category": "Plumbing",
+    "subcategory": "Sump Pumps",
+    "brand": "Weil-McLain",
+    "price": 149.99,
+    "unit": "Each",
+    "in_stock": false,
+    "specs": {
+      "body_material": "Bronze",
+      "connection": "1 in Sweat",
+      "speeds": 3,
+      "voltage": "115V",
+      "max_flow": "23 GPM"
+    },
+    "safety_sheet_id": null,
+    "tags": ["circulator pump", "boiler pump", "hydronic", "bronze"]
+  },
+  {
+    "sku": "MRO-10324",
+    "name": "Fernco P1056-415 Flexible PVC Coupling - 4 x 1-1/2 Inch",
+    "description": "Flexible rubber coupling connecting different pipe sizes and materials including PVC, cast iron, copper, and steel. Stainless steel band clamps provide uniform compression seal. Ideal for repair connections where misalignment or vibration isolation is needed.",
+    "category": "Plumbing",
+    "subcategory": "PVC Fittings",
+    "brand": "Fernco",
+    "price": 8.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "sizes": "4 in x 1-1/2 in",
+      "material": "PVC Elastomer",
+      "clamps": "Stainless Steel Band",
+      "compatible_pipe": "PVC, Cast Iron, Copper, Steel",
+      "standard": "ASTM C1173"
+    },
+    "safety_sheet_id": null,
+    "tags": ["flexible coupling", "Fernco", "transition", "repair coupling"]
+  },
+  {
+    "sku": "MRO-10325",
+    "name": "Rheem SP20060 Water Heater Thermostat - Upper",
+    "description": "Replacement upper thermostat for Rheem and Ruud electric water heaters with energy cut-off (ECO) safety reset. Adjustable temperature range from 90°F to 150°F. Direct factory replacement ensuring proper fit and UL-listed performance in tank-style water heaters.",
+    "category": "Plumbing",
+    "subcategory": "Water Heater Elements",
+    "brand": "Rheem",
+    "price": 16.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Upper Thermostat with ECO",
+      "temp_range": "90-150°F",
+      "voltage": "240V",
+      "compatibility": "Rheem / Ruud Electric",
+      "ul_listed": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["water heater thermostat", "upper", "ECO", "Rheem"]
+  },
+  {
+    "sku": "MRO-10326",
+    "name": "RIDGID 23498 Model 151 Quick-Acting Tubing Cutter",
+    "description": "Compact tubing cutter for 1/4 to 1-5/8 inch copper, brass, and aluminum tubing. Quick-acting feed screw advances cutting wheel rapidly to contact with tubing. Spare cutting wheel stored inside knob for field replacement without returning to the truck.",
+    "category": "Plumbing",
+    "subcategory": "Pipe Wrenches",
+    "brand": "RIDGID",
+    "price": 34.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "capacity": "1/4 to 1-5/8 in",
+      "material_cut": "Copper, Brass, Aluminum",
+      "feed_type": "Quick-Acting",
+      "spare_wheel": "Internal Storage",
+      "weight": "10.4 oz"
+    },
+    "safety_sheet_id": null,
+    "tags": ["tubing cutter", "copper cutter", "plumbing tool", "RIDGID"]
+  },
+  {
+    "sku": "MRO-10327",
+    "name": "Oatey 31013 Purple Primer for PVC/CPVC - 16 oz",
+    "description": "NSF-listed PVC/CPVC primer that softens and prepares pipe surfaces for solvent cement bonding. Purple color provides visual proof of primer application for building code inspection. Aggressive formula works in temperatures from 40°F to 110°F.",
+    "category": "Plumbing",
+    "subcategory": "Thread Sealant",
+    "brand": "Oatey",
+    "price": 6.99,
+    "unit": "16 oz Can",
+    "in_stock": true,
+    "specs": {
+      "type": "PVC/CPVC Primer",
+      "volume": "16 oz",
+      "color": "Purple",
+      "standard": "ASTM F656",
+      "temp_range": "40-110°F"
+    },
+    "safety_sheet_id": "SDS-303",
+    "tags": ["PVC primer", "purple primer", "pipe prep", "solvent cement"]
+  },
+  {
+    "sku": "MRO-10328",
+    "name": "Sharkbite 3/4 Inch Push-to-Connect Ball Valve",
+    "description": "Push-fit ball valve that installs on copper, PEX, and CPVC pipe without tools, soldering, or crimping. Chrome-plated DZR brass body with quarter-turn handle for easy operation. Demountable design allows valve removal and pipe reuse up to 5 times.",
+    "category": "Plumbing",
+    "subcategory": "Ball Valves",
+    "brand": "SharkBite",
+    "price": 24.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "3/4 in",
+      "type": "Ball Valve",
+      "connection": "Push-to-Connect",
+      "material": "DZR Brass",
+      "pressure_rating": "200 PSI"
+    },
+    "safety_sheet_id": null,
+    "tags": ["push-fit valve", "SharkBite", "ball valve", "no-solder"]
+  },
+  {
+    "sku": "MRO-10329",
+    "name": "Liberty Pumps 257 1/3 HP Automatic Sump/Effluent Pump",
+    "description": "Cast aluminum housing sump pump with VMF float switch for reliable automatic operation. 1/3 HP motor handles up to 50 GPM and lifts effluent 25 feet. Quick-disconnect power cord allows pump replacement without rewiring.",
+    "category": "Plumbing",
+    "subcategory": "Sump Pumps",
+    "brand": "Liberty Pumps",
+    "price": 199.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "horsepower": "1/3 HP",
+      "discharge": "1-1/2 in",
+      "max_head": "25 ft",
+      "max_gpm": 50,
+      "float_type": "VMF Vertical Magnetic"
+    },
+    "safety_sheet_id": null,
+    "tags": ["sump pump", "effluent pump", "automatic", "cast aluminum"]
+  },
+  {
+    "sku": "MRO-10330",
+    "name": "Watts 36C-510 Stainless Steel Water Supply Connector - 3/4 x 1 Inch",
+    "description": "Braided stainless steel flex connector for water heater supply connections. 18-inch length with 3/4-inch FIP x 1-inch FIP ends fits most standard installations. Inner EPDM tube rated for continuous hot water service up to 200°F.",
+    "category": "Plumbing",
+    "subcategory": "Water Heater Elements",
+    "brand": "Watts",
+    "price": 14.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "length": "18 in",
+      "connection": "3/4 in FIP x 1 in FIP",
+      "material": "Braided Stainless Steel / EPDM",
+      "max_temp": "200°F",
+      "max_pressure": "200 PSI"
+    },
+    "safety_sheet_id": null,
+    "tags": ["flex connector", "water heater", "stainless steel", "supply line"]
+  },
+  {
+    "sku": "MRO-10401",
+    "name": "Southwire Romex SIMpull 12/2 NM-B Wire - 250 ft",
+    "description": "12-gauge 2-conductor with ground non-metallic sheathed cable for 20-amp residential branch circuits. SIMpull technology reduces pulling friction by up to 50% for easier installation. UL-listed NM-B type for dry interior wiring in wood-frame construction.",
+    "category": "Electrical",
+    "subcategory": "Wire",
+    "brand": "Southwire",
+    "price": 89.99,
+    "unit": "250 ft Roll",
+    "in_stock": true,
+    "specs": {
+      "gauge": "12 AWG",
+      "conductors": "2 + Ground",
+      "type": "NM-B (Romex)",
+      "ampacity": "20A",
+      "length": "250 ft"
+    },
+    "safety_sheet_id": "SDS-402",
+    "tags": ["Romex", "12/2", "NM-B", "residential wiring"]
+  },
+  {
+    "sku": "MRO-10402",
+    "name": "Southwire THHN/THWN-2 14 AWG Stranded Copper Wire - 500 ft",
+    "description": "Single-conductor stranded copper building wire with dual-rated THHN/THWN-2 insulation for wet and dry locations. 14-gauge for 15-amp circuits in conduit or raceway systems. Color-coded PVC insulation with nylon jacket resists moisture, oil, and gasoline.",
+    "category": "Electrical",
+    "subcategory": "Wire",
+    "brand": "Southwire",
+    "price": 54.99,
+    "unit": "500 ft Spool",
+    "in_stock": true,
+    "specs": {
+      "gauge": "14 AWG",
+      "stranding": "Stranded",
+      "insulation": "THHN/THWN-2",
+      "ampacity": "15A",
+      "length": "500 ft"
+    },
+    "safety_sheet_id": "SDS-403",
+    "tags": ["THHN", "14 gauge", "building wire", "conduit wire"]
+  },
+  {
+    "sku": "MRO-10403",
+    "name": "Southwire 10/3 UF-B Underground Feeder Cable - 100 ft",
+    "description": "Direct-burial underground feeder cable for outdoor circuits, landscape lighting, and outbuilding power runs. 10-gauge 3-conductor with ground rated for 30-amp circuits. Moisture-resistant gray jacket suitable for wet locations and direct earth contact.",
+    "category": "Electrical",
+    "subcategory": "Wire",
+    "brand": "Southwire",
+    "price": 119.99,
+    "unit": "100 ft Roll",
+    "in_stock": true,
+    "specs": {
+      "gauge": "10 AWG",
+      "conductors": "3 + Ground",
+      "type": "UF-B",
+      "ampacity": "30A",
+      "length": "100 ft"
+    },
+    "safety_sheet_id": "SDS-404",
+    "tags": ["UF-B", "underground", "direct burial", "outdoor wiring"]
+  },
+  {
+    "sku": "MRO-10404",
+    "name": "Square D QO120 Single-Pole 20-Amp Circuit Breaker",
+    "description": "Plug-on circuit breaker for Square D QO load centers providing 20-amp overcurrent protection. Visi-Trip indicator shows red when breaker has tripped for fast troubleshooting. QO breakers have been the standard for residential panels for over 50 years.",
+    "category": "Electrical",
+    "subcategory": "Circuit Breakers",
+    "brand": "Square D",
+    "price": 7.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Single-Pole",
+      "amperage": "20A",
+      "voltage": "120/240V",
+      "interrupting_rating": "10 kAIC",
+      "panel_type": "QO"
+    },
+    "safety_sheet_id": null,
+    "tags": ["circuit breaker", "20 amp", "QO", "single pole"]
+  },
+  {
+    "sku": "MRO-10405",
+    "name": "Eaton BR230 Double-Pole 30-Amp Circuit Breaker",
+    "description": "Type BR plug-in circuit breaker for Eaton BR load centers providing double-pole 30-amp protection for dryer, water heater, and other 240V circuits. Trip indication flag provides clear visual identification of tripped breaker in the panel.",
+    "category": "Electrical",
+    "subcategory": "Circuit Breakers",
+    "brand": "Eaton",
+    "price": 12.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Double-Pole",
+      "amperage": "30A",
+      "voltage": "120/240V",
+      "interrupting_rating": "10 kAIC",
+      "panel_type": "BR"
+    },
+    "safety_sheet_id": null,
+    "tags": ["circuit breaker", "30 amp", "double pole", "240V"]
+  },
+  {
+    "sku": "MRO-10406",
+    "name": "Square D QO120CAFI 20-Amp Combination Arc-Fault Breaker",
+    "description": "Combination AFCI breaker detecting both parallel and series arc faults that can cause electrical fires. Required by NEC 2020 for most 15- and 20-amp branch circuits in dwelling units. Plug-on neutral design eliminates pigtail wiring for faster installation.",
+    "category": "Electrical",
+    "subcategory": "Circuit Breakers",
+    "brand": "Square D",
+    "price": 42.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Single-Pole AFCI",
+      "amperage": "20A",
+      "voltage": "120V",
+      "arc_fault_type": "Combination",
+      "neutral": "Plug-On"
+    },
+    "safety_sheet_id": null,
+    "tags": ["AFCI", "arc fault", "circuit breaker", "fire prevention"]
+  },
+  {
+    "sku": "MRO-10407",
+    "name": "Allied Tube 1/2 Inch EMT Conduit - 10 ft Stick",
+    "description": "Galvanized steel electrical metallic tubing for protecting conductors in exposed and concealed wiring installations. 1/2-inch trade size accepts up to four 12 AWG THHN conductors per NEC Chapter 9. UL listed with factory-reamed ends ready for compression fittings.",
+    "category": "Electrical",
+    "subcategory": "Conduit",
+    "brand": "Allied Tube",
+    "price": 4.99,
+    "unit": "10 ft Stick",
+    "in_stock": true,
+    "specs": {
+      "trade_size": "1/2 in",
+      "type": "EMT",
+      "material": "Galvanized Steel",
+      "length": "10 ft",
+      "wall_thickness": "0.042 in"
+    },
+    "safety_sheet_id": null,
+    "tags": ["EMT conduit", "electrical conduit", "galvanized", "raceway"]
+  },
+  {
+    "sku": "MRO-10408",
+    "name": "Carlon E942D Schedule 40 PVC Conduit - 3/4 Inch x 10 ft",
+    "description": "Schedule 40 rigid PVC electrical conduit for underground and exposed outdoor electrical installations. Lightweight non-metallic construction resists corrosion, sunlight, and moisture. Bell end allows solvent-welded connections without couplings.",
+    "category": "Electrical",
+    "subcategory": "Conduit",
+    "brand": "Carlon",
+    "price": 3.99,
+    "unit": "10 ft Stick",
+    "in_stock": true,
+    "specs": {
+      "trade_size": "3/4 in",
+      "type": "Schedule 40 PVC",
+      "material": "Rigid PVC",
+      "length": "10 ft",
+      "end_type": "Bell End"
+    },
+    "safety_sheet_id": null,
+    "tags": ["PVC conduit", "Schedule 40", "non-metallic", "underground"]
+  },
+  {
+    "sku": "MRO-10409",
+    "name": "Steel City 52151-1/2-3/4 4-Inch Square Junction Box",
+    "description": "Galvanized steel 4-inch square junction box with 1/2-inch and 3/4-inch knockouts for EMT conduit connections. 21 cubic inch capacity meets NEC box fill requirements for multiple conductors. Raised ground screw for secure equipment grounding conductor termination.",
+    "category": "Electrical",
+    "subcategory": "Junction Boxes",
+    "brand": "Steel City",
+    "price": 2.79,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "size": "4 in Square",
+      "depth": "1-1/2 in",
+      "material": "Galvanized Steel",
+      "capacity": "21 cu in",
+      "knockouts": "1/2 in, 3/4 in"
+    },
+    "safety_sheet_id": null,
+    "tags": ["junction box", "4-inch square", "steel box", "electrical box"]
+  },
+  {
+    "sku": "MRO-10410",
+    "name": "Carlon B618R Round Old-Work Outlet Box - 18 cu in",
+    "description": "Non-metallic old-work (remodel) outlet box with swing clamps for mounting in existing drywall. 18 cubic inch capacity for switch and receptacle installations in finished walls. Accepts NM-B cable with built-in cable clamps that grip cable jacket securely.",
+    "category": "Electrical",
+    "subcategory": "Junction Boxes",
+    "brand": "Carlon",
+    "price": 1.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Old-Work (Remodel)",
+      "shape": "Round",
+      "material": "PVC",
+      "capacity": "18 cu in",
+      "mounting": "Swing Clamps"
+    },
+    "safety_sheet_id": null,
+    "tags": ["outlet box", "old work", "remodel box", "non-metallic"]
+  },
+  {
+    "sku": "MRO-10411",
+    "name": "Ideal Industries 30-073 Wire-Nut Wire Connectors - Yellow, 100 Pack",
+    "description": "Spring-loaded twist-on wire connectors for joining 2 to 4 solid or stranded copper conductors from 18 to 12 AWG. Flame-retardant polypropylene shell withstands temperatures up to 221°F. Pre-filled with oxide inhibitor for reliable connections in damp environments.",
+    "category": "Electrical",
+    "subcategory": "Wire Nuts",
+    "brand": "Ideal Industries",
+    "price": 11.99,
+    "unit": "Box of 100",
+    "in_stock": true,
+    "specs": {
+      "color": "Yellow (Medium)",
+      "wire_range": "18-12 AWG",
+      "max_conductors": 4,
+      "material": "Polypropylene",
+      "quantity": 100
+    },
+    "safety_sheet_id": null,
+    "tags": ["wire nut", "wire connector", "twist-on", "yellow"]
+  },
+  {
+    "sku": "MRO-10412",
+    "name": "Wago 221-415 Lever-Nut Compact Splicing Connector - 5 Conductor",
+    "description": "Tool-free lever-operated wire connector for solid, stranded, and fine-stranded copper conductors from 24 to 12 AWG. Transparent housing allows visual verification of proper wire insertion. Reusable design opens and closes for circuit modifications.",
+    "category": "Electrical",
+    "subcategory": "Wire Nuts",
+    "brand": "Wago",
+    "price": 1.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "ports": 5,
+      "wire_range": "24-12 AWG",
+      "type": "Lever-Nut",
+      "material": "Polycarbonate",
+      "reusable": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["Wago connector", "lever nut", "splicing", "tool-free"]
+  },
+  {
+    "sku": "MRO-10413",
+    "name": "Thomas & Betts TY525M Ty-Rap Cable Ties - 7.3 Inch, 50 lb - 1000 Pack",
+    "description": "Nylon 6/6 cable ties with one-piece construction and stainless steel locking barb for secure cable management. UV-resistant black material suitable for outdoor and indoor installations. 7.3-inch length bundles cables up to 1.75 inches in diameter.",
+    "category": "Electrical",
+    "subcategory": "Cable Ties",
+    "brand": "Thomas & Betts",
+    "price": 29.99,
+    "unit": "Bag of 1000",
+    "in_stock": true,
+    "specs": {
+      "length": "7.3 in",
+      "tensile_strength": "50 lbs",
+      "material": "Nylon 6/6",
+      "color": "Black (UV Resistant)",
+      "quantity": 1000
+    },
+    "safety_sheet_id": null,
+    "tags": ["cable ties", "zip ties", "wire management", "UV resistant"]
+  },
+  {
+    "sku": "MRO-10414",
+    "name": "Panduit PLT1M-M0 Dome-Top Cable Ties - 4 Inch, 18 lb - 1000 Pack",
+    "description": "Miniature cable ties for low-voltage data and telecom cable bundling. Dome-top design prevents snagging on adjacent cables during installation. Natural nylon color for indoor use in data centers, telecommunications rooms, and control panels.",
+    "category": "Electrical",
+    "subcategory": "Cable Ties",
+    "brand": "Panduit",
+    "price": 19.99,
+    "unit": "Bag of 1000",
+    "in_stock": true,
+    "specs": {
+      "length": "4 in",
+      "tensile_strength": "18 lbs",
+      "material": "Nylon 6/6",
+      "color": "Natural",
+      "quantity": 1000
+    },
+    "safety_sheet_id": null,
+    "tags": ["miniature cable tie", "data cable", "dome top", "telecom"]
+  },
+  {
+    "sku": "MRO-10415",
+    "name": "Fluke 117 Electrician's True-RMS Digital Multimeter",
+    "description": "CAT III 600V rated multimeter with non-contact voltage detection and AutoVolt automatic AC/DC voltage selection. True-RMS measurements provide accurate readings on non-linear loads from VFDs and electronic ballasts. Compact design fits comfortably in tool pouches.",
+    "category": "Electrical",
+    "subcategory": "Multimeters",
+    "brand": "Fluke",
+    "price": 219.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "True-RMS Digital",
+      "voltage_range": "600V AC/DC",
+      "cat_rating": "CAT III 600V",
+      "ncv_detection": true,
+      "auto_volt": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["multimeter", "Fluke", "True-RMS", "electrician"]
+  },
+  {
+    "sku": "MRO-10416",
+    "name": "Klein Tools MM600 Auto-Ranging Digital Multimeter",
+    "description": "Durable auto-ranging multimeter with CATIII 1000V / CATIV 600V safety rating for electrical trade professionals. Measures AC/DC voltage, current, resistance, capacitance, frequency, and temperature. TRMS technology ensures accuracy on noisy power circuits.",
+    "category": "Electrical",
+    "subcategory": "Multimeters",
+    "brand": "Klein Tools",
+    "price": 89.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "True-RMS Auto-Ranging",
+      "voltage_range": "1000V AC/DC",
+      "cat_rating": "CAT III 1000V / CAT IV 600V",
+      "temperature": true,
+      "capacitance": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["multimeter", "Klein", "auto-ranging", "TRMS"]
+  },
+  {
+    "sku": "MRO-10417",
+    "name": "Leviton T5325-W 15-Amp Tamper-Resistant Duplex Receptacle - White",
+    "description": "Residential-grade duplex receptacle with built-in shutter mechanism preventing insertion of foreign objects. NEC 2020 requires tamper-resistant receptacles in all dwelling unit locations. Impact-resistant thermoplastic face and back body for durability.",
+    "category": "Electrical",
+    "subcategory": "Receptacles",
+    "brand": "Leviton",
+    "price": 2.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "amperage": "15A",
+      "voltage": "125V",
+      "type": "Duplex Receptacle",
+      "tamper_resistant": true,
+      "color": "White"
+    },
+    "safety_sheet_id": null,
+    "tags": ["receptacle", "outlet", "tamper resistant", "residential"]
+  },
+  {
+    "sku": "MRO-10418",
+    "name": "Leviton GFNT1-W 15-Amp Self-Test GFCI Receptacle - White",
+    "description": "Self-testing GFCI receptacle that automatically tests ground fault protection every 3 seconds. Slim design with LED status indicator and lockout feature that prevents reset if protection is compromised. UL 943 listed for personnel protection in wet locations.",
+    "category": "Electrical",
+    "subcategory": "Receptacles",
+    "brand": "Leviton",
+    "price": 18.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "amperage": "15A",
+      "voltage": "125V",
+      "type": "GFCI Receptacle",
+      "self_test": true,
+      "color": "White"
+    },
+    "safety_sheet_id": null,
+    "tags": ["GFCI", "receptacle", "ground fault", "bathroom"]
+  },
+  {
+    "sku": "MRO-10419",
+    "name": "Eaton CHFCAF120 20-Amp Combination AFCI/GFCI Breaker",
+    "description": "Dual-function circuit breaker providing both arc-fault and ground-fault protection in a single device. Eliminates need for separate GFCI receptacles on AFCI-protected circuits. Self-test feature verifies protection integrity every 3 seconds.",
+    "category": "Electrical",
+    "subcategory": "Circuit Breakers",
+    "brand": "Eaton",
+    "price": 49.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "AFCI/GFCI Dual Function",
+      "amperage": "20A",
+      "voltage": "120V",
+      "panel_type": "CH",
+      "self_test": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["dual function", "AFCI GFCI", "circuit breaker", "Eaton CH"]
+  },
+  {
+    "sku": "MRO-10420",
+    "name": "Halex 91105 1/2 Inch EMT Compression Connector - 25 Pack",
+    "description": "Zinc die-cast compression connectors for securing EMT conduit to junction boxes, panels, and enclosures. Rain-tight construction when properly installed per manufacturer instructions. Concrete-tight rating suitable for embedding in poured concrete.",
+    "category": "Electrical",
+    "subcategory": "Conduit",
+    "brand": "Halex",
+    "price": 9.99,
+    "unit": "Pack of 25",
+    "in_stock": true,
+    "specs": {
+      "trade_size": "1/2 in",
+      "type": "Compression Connector",
+      "material": "Zinc Die-Cast",
+      "rain_tight": true,
+      "quantity": 25
+    },
+    "safety_sheet_id": null,
+    "tags": ["EMT connector", "compression fitting", "conduit fitting", "rain-tight"]
+  },
+  {
+    "sku": "MRO-10421",
+    "name": "Southwire 6/3 NM-B Romex Wire with Ground - 125 ft",
+    "description": "6-gauge 3-conductor with ground non-metallic sheathed cable for 50/60-amp circuits powering ranges, cooktops, and subpanels. SIMpull coating reduces installation friction in long residential runs. NM-B rated for dry interior locations in wood-frame construction.",
+    "category": "Electrical",
+    "subcategory": "Wire",
+    "brand": "Southwire",
+    "price": 279.00,
+    "unit": "125 ft Roll",
+    "in_stock": true,
+    "specs": {
+      "gauge": "6 AWG",
+      "conductors": "3 + Ground",
+      "type": "NM-B (Romex)",
+      "ampacity": "55A",
+      "length": "125 ft"
+    },
+    "safety_sheet_id": null,
+    "tags": ["Romex", "6/3", "range wire", "heavy gauge"]
+  },
+  {
+    "sku": "MRO-10422",
+    "name": "Arlington NM844 4-Gang Screw-On Non-Metallic Box",
+    "description": "4-gang non-metallic device box for new construction switch and receptacle installations. Captive mounting nails for quick attachment to wood studs. Built-in NM cable clamps with depth markings ensure proper cable insertion and jacket retention.",
+    "category": "Electrical",
+    "subcategory": "Junction Boxes",
+    "brand": "Arlington",
+    "price": 5.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "gangs": 4,
+      "material": "PVC",
+      "capacity": "72.5 cu in",
+      "mounting": "Nail-On",
+      "cable_clamps": "Built-In"
+    },
+    "safety_sheet_id": null,
+    "tags": ["4-gang box", "non-metallic", "new construction", "device box"]
+  },
+  {
+    "sku": "MRO-10423",
+    "name": "Hubbell RR201W 20-Amp Single Receptacle - White",
+    "description": "Specification-grade single receptacle for dedicated 20-amp circuits powering commercial equipment and appliances. Back and side wire terminals accept 12 and 10 AWG conductors. Impact-resistant nylon face meets federal specification W-C-596 for commercial use.",
+    "category": "Electrical",
+    "subcategory": "Receptacles",
+    "brand": "Hubbell",
+    "price": 5.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "amperage": "20A",
+      "voltage": "125V",
+      "type": "Single Receptacle",
+      "grade": "Specification",
+      "nema_config": "5-20R"
+    },
+    "safety_sheet_id": null,
+    "tags": ["single receptacle", "20 amp", "dedicated circuit", "commercial"]
+  },
+  {
+    "sku": "MRO-10424",
+    "name": "Ideal 30-454 Twist-On Wire Connector - Red, 500 Pack",
+    "description": "Professional-grade red wire connectors for splicing 3 to 4 conductors of 14 to 10 AWG in commercial and industrial wiring. Square wire spring provides constant pressure on conductor surfaces. Bulk packaging with resealable jar for organized storage on jobsites.",
+    "category": "Electrical",
+    "subcategory": "Wire Nuts",
+    "brand": "Ideal Industries",
+    "price": 39.99,
+    "unit": "Jar of 500",
+    "in_stock": true,
+    "specs": {
+      "color": "Red (Large)",
+      "wire_range": "14-10 AWG",
+      "max_conductors": 4,
+      "material": "Thermoplastic",
+      "quantity": 500
+    },
+    "safety_sheet_id": null,
+    "tags": ["wire nut", "red", "large connector", "bulk"]
+  },
+  {
+    "sku": "MRO-10425",
+    "name": "Fluke 323 True-RMS Clamp Meter",
+    "description": "Compact clamp meter measuring AC current up to 400A and AC/DC voltage up to 600V. True-RMS sensing provides accurate readings on non-sinusoidal waveforms from variable frequency drives. Slim jaw design fits into tight panel and junction box spaces.",
+    "category": "Electrical",
+    "subcategory": "Multimeters",
+    "brand": "Fluke",
+    "price": 159.00,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "type": "Clamp Meter",
+      "ac_current": "400A",
+      "voltage": "600V AC/DC",
+      "cat_rating": "CAT III 600V / CAT IV 300V",
+      "jaw_opening": "1.18 in"
+    },
+    "safety_sheet_id": null,
+    "tags": ["clamp meter", "Fluke", "current measurement", "TRMS"]
+  },
+  {
+    "sku": "MRO-10426",
+    "name": "Southwire THHN/THWN-2 10 AWG Stranded Wire - Green 500 ft",
+    "description": "10-gauge green stranded THHN copper wire used as equipment grounding conductor in conduit systems. Dual-rated insulation suitable for both wet and dry locations up to 90°C. Required by NEC for grounding in metal conduit and raceway installations.",
+    "category": "Electrical",
+    "subcategory": "Wire",
+    "brand": "Southwire",
+    "price": 99.99,
+    "unit": "500 ft Spool",
+    "in_stock": true,
+    "specs": {
+      "gauge": "10 AWG",
+      "stranding": "Stranded",
+      "insulation": "THHN/THWN-2",
+      "color": "Green (Ground)",
+      "length": "500 ft"
+    },
+    "safety_sheet_id": null,
+    "tags": ["ground wire", "green", "10 gauge", "THHN"]
+  },
+  {
+    "sku": "MRO-10427",
+    "name": "Carlon E943F 1 Inch Schedule 40 PVC Conduit Body - Type LB",
+    "description": "PVC conduit body providing 90-degree directional change for underground-to-surface conduit transitions. Type LB configuration for back-of-panel entries and service entrance installations. Removable cover with gasket for conductor pulling and inspection access.",
+    "category": "Electrical",
+    "subcategory": "Conduit",
+    "brand": "Carlon",
+    "price": 8.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "trade_size": "1 in",
+      "type": "LB Conduit Body",
+      "material": "PVC",
+      "cover": "Removable with Gasket",
+      "standard": "UL 514B"
+    },
+    "safety_sheet_id": null,
+    "tags": ["conduit body", "LB", "PVC", "service entrance"]
+  },
+  {
+    "sku": "MRO-10428",
+    "name": "Klein Tools 11055 Klein-Kurve Wire Stripper/Cutter - 10-18 AWG",
+    "description": "Precision-ground stripping holes cleanly strip 10 to 18 AWG solid and stranded wire without nicking conductors. Serrated nose for pulling and looping wire around terminal screws. Ergonomic curved handles with finger stops for comfortable repetitive use.",
+    "category": "Electrical",
+    "subcategory": "Cable Ties",
+    "brand": "Klein Tools",
+    "price": 22.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "strip_range": "10-18 AWG",
+      "type": "Wire Stripper/Cutter",
+      "material": "Hardened Steel",
+      "handles": "Curved Ergonomic",
+      "length": "7.4 in"
+    },
+    "safety_sheet_id": null,
+    "tags": ["wire stripper", "Klein", "electrician tool", "wire cutter"]
+  },
+  {
+    "sku": "MRO-10429",
+    "name": "Leviton 5601-2W 15-Amp Single-Pole Toggle Switch - White",
+    "description": "Residential-grade single-pole toggle switch for general lighting control. Side-wired and push-in wiring terminals accept 14 and 12 AWG conductors. Grounding green hex head screw bonds switch yoke to equipment grounding conductor per NEC requirements.",
+    "category": "Electrical",
+    "subcategory": "Receptacles",
+    "brand": "Leviton",
+    "price": 1.29,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "amperage": "15A",
+      "voltage": "120V",
+      "type": "Single-Pole Toggle",
+      "grade": "Residential",
+      "color": "White"
+    },
+    "safety_sheet_id": null,
+    "tags": ["toggle switch", "light switch", "single pole", "residential"]
+  },
+  {
+    "sku": "MRO-10430",
+    "name": "3M Scotch 35 Vinyl Electrical Tape - Multi-Color Pack (5 Colors)",
+    "description": "Professional-grade vinyl electrical tape for phase identification, color coding, and insulation in wiring up to 600V. Pack includes black, red, blue, white, and green rolls for NEC-compliant conductor marking. Stretches and conforms to irregular shapes with pressure-sensitive adhesive.",
+    "category": "Electrical",
+    "subcategory": "Cable Ties",
+    "brand": "3M",
+    "price": 19.99,
+    "unit": "Pack of 5 Rolls",
+    "in_stock": true,
+    "specs": {
+      "width": "3/4 in",
+      "length": "66 ft per roll",
+      "material": "Vinyl",
+      "voltage_rating": "600V",
+      "colors": "Black, Red, Blue, White, Green"
+    },
+    "safety_sheet_id": "SDS-401",
+    "tags": ["electrical tape", "Scotch 35", "color coding", "phase marking"]
+  },
+  {
+    "sku": "MRO-10501",
+    "name": "Simpson Strong-Tie HDG Hot-Dip Galvanized 1/2 x 6 Inch Hex Bolt - 25 Pack",
+    "description": "Hot-dip galvanized hex bolt for structural wood-to-wood and wood-to-steel connections in outdoor and treated-lumber applications. Grade 5 medium carbon steel provides 120,000 PSI tensile strength. Thick zinc coating resists corrosion from pressure-treated chemicals.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Hex Bolts",
+    "brand": "Simpson Strong-Tie",
+    "price": 29.99,
+    "unit": "Box of 25",
+    "in_stock": true,
+    "specs": {
+      "diameter": "1/2 in",
+      "length": "6 in",
+      "grade": "Grade 5",
+      "finish": "Hot-Dip Galvanized",
+      "thread": "UNC"
+    },
+    "safety_sheet_id": "SDS-505",
+    "tags": ["hex bolt", "galvanized", "structural", "outdoor"]
+  },
+  {
+    "sku": "MRO-10502",
+    "name": "Nucor Fastener 3/8-16 x 2 Inch Grade 8 Hex Cap Screw - 50 Pack",
+    "description": "Grade 8 alloy steel hex cap screw with yellow zinc dichromate finish for high-strength machinery and automotive assemblies. 150,000 PSI minimum tensile strength for critical bolted connections. Full thread engagement for optimal clamp load distribution.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Hex Bolts",
+    "brand": "Nucor Fastener",
+    "price": 18.49,
+    "unit": "Box of 50",
+    "in_stock": true,
+    "specs": {
+      "diameter": "3/8-16",
+      "length": "2 in",
+      "grade": "Grade 8",
+      "finish": "Yellow Zinc Dichromate",
+      "thread_type": "Full"
+    },
+    "safety_sheet_id": "SDS-507",
+    "tags": ["hex cap screw", "Grade 8", "high strength", "machinery"]
+  },
+  {
+    "sku": "MRO-10503",
+    "name": "GRK RSS Rugged Structural Screw - 5/16 x 4 Inch - 50 Pack",
+    "description": "Code-compliant structural wood screw approved as an alternative to lag screws and through-bolts in IRC and IBC applications. Climatek coating provides 500-hour salt spray corrosion resistance for exterior use. Self-countersinking washer head eliminates pre-drilling.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Lag Screws",
+    "brand": "GRK Fasteners",
+    "price": 34.99,
+    "unit": "Box of 50",
+    "in_stock": true,
+    "specs": {
+      "diameter": "5/16 in",
+      "length": "4 in",
+      "material": "Carbon Steel",
+      "finish": "Climatek",
+      "head_type": "Washer Head"
+    },
+    "safety_sheet_id": "SDS-508",
+    "tags": ["structural screw", "lag screw alternative", "deck", "ledger"]
+  },
+  {
+    "sku": "MRO-10504",
+    "name": "Power Pro 5/16 x 3 Inch Hex Lag Screw - Zinc Plated - 100 Pack",
+    "description": "Zinc-plated steel hex lag screw for heavy-duty wood fastening in ledger board attachments, playground equipment, and structural framing. Gimlet point for easy starting without pre-drilling in softwood. National coarse thread provides high withdrawal resistance in wood grain.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Lag Screws",
+    "brand": "Power Pro",
+    "price": 24.99,
+    "unit": "Box of 100",
+    "in_stock": true,
+    "specs": {
+      "diameter": "5/16 in",
+      "length": "3 in",
+      "material": "Steel",
+      "finish": "Zinc Plated",
+      "head_type": "Hex"
+    },
+    "safety_sheet_id": null,
+    "tags": ["lag screw", "hex lag", "wood fastener", "zinc plated"]
+  },
+  {
+    "sku": "MRO-10505",
+    "name": "Red Head Trubolt Wedge Anchor - 3/8 x 3-3/4 Inch - 50 Pack",
+    "description": "Mechanical wedge anchor for attaching equipment, brackets, and structural members to concrete and solid masonry. Torque-controlled expansion ensures consistent clamp force without over-tightening. Carbon steel with zinc plating for interior dry-location applications.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Anchors",
+    "brand": "Red Head (ITW)",
+    "price": 32.99,
+    "unit": "Box of 50",
+    "in_stock": true,
+    "specs": {
+      "diameter": "3/8 in",
+      "length": "3-3/4 in",
+      "base_material": "Concrete / Solid Masonry",
+      "type": "Wedge Anchor",
+      "finish": "Zinc Plated"
+    },
+    "safety_sheet_id": "SDS-504",
+    "tags": ["wedge anchor", "concrete anchor", "Trubolt", "mechanical"]
+  },
+  {
+    "sku": "MRO-10506",
+    "name": "Hilti HUS-HR 1/4 x 3 Inch Screw Anchor - 100 Pack",
+    "description": "Concrete screw anchor for medium-duty fastening in cracked and uncracked concrete. Hex washer head drives with standard impact driver for fast installation without a setting tool. ICC-ES report ESR-3027 provides code-compliant design values for structural applications.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Anchors",
+    "brand": "Hilti",
+    "price": 49.99,
+    "unit": "Box of 100",
+    "in_stock": true,
+    "specs": {
+      "diameter": "1/4 in",
+      "length": "3 in",
+      "type": "Screw Anchor",
+      "base_material": "Concrete",
+      "head_type": "Hex Washer"
+    },
+    "safety_sheet_id": null,
+    "tags": ["screw anchor", "concrete screw", "Tapcon alternative", "Hilti"]
+  },
+  {
+    "sku": "MRO-10507",
+    "name": "Hillman Grade 8 SAE Flat Washer Assortment - 350 Piece",
+    "description": "Assorted SAE flat washers in sizes from 1/4 to 3/4 inch for distributing bolt load over larger surface areas. Grade 8 hardened steel prevents washer deformation under high clamp loads. Organized compartment case for shop and field use across maintenance tasks.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Washers",
+    "brand": "Hillman",
+    "price": 29.99,
+    "unit": "Kit of 350",
+    "in_stock": true,
+    "specs": {
+      "sizes": "1/4, 5/16, 3/8, 7/16, 1/2, 5/8, 3/4 in",
+      "type": "SAE Flat Washer",
+      "material": "Grade 8 Hardened Steel",
+      "finish": "Zinc Plated",
+      "quantity": 350
+    },
+    "safety_sheet_id": null,
+    "tags": ["flat washer", "SAE", "assortment", "Grade 8"]
+  },
+  {
+    "sku": "MRO-10508",
+    "name": "Hillman Stainless Steel Split Lock Washer Kit - 200 Piece",
+    "description": "Assorted 18-8 stainless steel split lock washers from #6 to 1/2 inch for vibration-resistant connections in corrosive environments. Spring action of split ring creates tension that resists bolt loosening under dynamic loads. Ideal for marine, food processing, and outdoor equipment.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Washers",
+    "brand": "Hillman",
+    "price": 24.99,
+    "unit": "Kit of 200",
+    "in_stock": true,
+    "specs": {
+      "sizes": "#6 to 1/2 in",
+      "type": "Split Lock Washer",
+      "material": "18-8 Stainless Steel",
+      "quantity": 200,
+      "case_type": "Compartmented"
+    },
+    "safety_sheet_id": null,
+    "tags": ["lock washer", "stainless steel", "anti-vibration", "assortment"]
+  },
+  {
+    "sku": "MRO-10509",
+    "name": "Hillman Nylon-Insert Lock Nut (Nyloc) Assortment - 200 Piece",
+    "description": "Assorted zinc-plated nylon-insert lock nuts from #6-32 to 1/2-13 for tamper-resistant and vibration-proof fastening. Nylon insert deforms around bolt threads to create prevailing torque that resists loosening. Reusable for up to 5 removal/installation cycles.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Nuts",
+    "brand": "Hillman",
+    "price": 19.99,
+    "unit": "Kit of 200",
+    "in_stock": true,
+    "specs": {
+      "sizes": "#6-32 to 1/2-13",
+      "type": "Nylon-Insert Lock Nut (Nyloc)",
+      "material": "Steel",
+      "finish": "Zinc Plated",
+      "quantity": 200
+    },
+    "safety_sheet_id": null,
+    "tags": ["nyloc nut", "lock nut", "vibration resistant", "assortment"]
+  },
+  {
+    "sku": "MRO-10510",
+    "name": "Brighton-Best 3/8-16 Grade 5 Hex Nut - Zinc Plated - 100 Pack",
+    "description": "Grade 5 hex nut for general-purpose fastening with matching Grade 5 or Grade 8 hex bolts. Machine-chamfered bearing face provides uniform seating on clamped surfaces. UNC thread pitch for compatibility with standard American fastener systems.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Nuts",
+    "brand": "Brighton-Best",
+    "price": 8.99,
+    "unit": "Box of 100",
+    "in_stock": true,
+    "specs": {
+      "size": "3/8-16",
+      "grade": "Grade 5",
+      "material": "Medium Carbon Steel",
+      "finish": "Zinc Plated",
+      "thread": "UNC"
+    },
+    "safety_sheet_id": null,
+    "tags": ["hex nut", "Grade 5", "zinc plated", "UNC"]
+  },
+  {
+    "sku": "MRO-10511",
+    "name": "POP Avdel Aluminum/Steel Open-End Blind Rivets - 1/8 x 1/4 - 500 Pack",
+    "description": "Dome-head blind rivets for sheet metal, HVAC ductwork, and thin-gauge steel assemblies where only one side is accessible. Aluminum mandrel with steel nail provides 240 lbs shear strength per rivet. Recommended grip range of 0.062 to 0.250 inch total material thickness.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Rivets",
+    "brand": "POP Avdel",
+    "price": 14.99,
+    "unit": "Box of 500",
+    "in_stock": true,
+    "specs": {
+      "diameter": "1/8 in",
+      "grip_range": "0.062-0.250 in",
+      "material": "Aluminum Body / Steel Mandrel",
+      "head_type": "Dome",
+      "shear_strength": "240 lbs"
+    },
+    "safety_sheet_id": null,
+    "tags": ["blind rivet", "pop rivet", "sheet metal", "HVAC"]
+  },
+  {
+    "sku": "MRO-10512",
+    "name": "Marson HP-2 Professional Hand Riveter",
+    "description": "Heavy-duty hand riveting tool accepting 3/32, 1/8, 5/32, and 3/16 inch blind rivets. Ergonomic vinyl-dipped handles with spring return for reduced hand fatigue during repetitive riveting. Includes 4 interchangeable nosepieces and wrench for nosepiece changes.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Rivets",
+    "brand": "Marson",
+    "price": 39.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "rivet_sizes": "3/32, 1/8, 5/32, 3/16 in",
+      "type": "Hand Riveter",
+      "material": "Steel",
+      "nosepieces_included": 4,
+      "handle": "Vinyl-Dipped"
+    },
+    "safety_sheet_id": null,
+    "tags": ["hand riveter", "rivet tool", "pop rivet gun", "sheet metal"]
+  },
+  {
+    "sku": "MRO-10513",
+    "name": "Bessey GS-12 12-Inch Bar Clamp / Spreader",
+    "description": "Dual-function bar clamp converts to a spreader with simple jaw reversal. 600-lb clamping force with non-marring pads protects workpiece surfaces during glue-ups and assemblies. Ergonomic pistol-grip handle with quick-slide jaw for one-handed operation.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Clamps",
+    "brand": "Bessey",
+    "price": 14.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "throat_depth": "2.5 in",
+      "capacity": "12 in",
+      "clamping_force": "600 lbs",
+      "type": "Bar Clamp / Spreader",
+      "pad_type": "Non-Marring"
+    },
+    "safety_sheet_id": null,
+    "tags": ["bar clamp", "spreader", "woodworking", "glue-up"]
+  },
+  {
+    "sku": "MRO-10514",
+    "name": "Irwin QUICK-GRIP XP600 24-Inch One-Handed Bar Clamp",
+    "description": "One-handed trigger clamp with 600 lbs of clamping force for heavy-duty woodworking and fabrication. Swivel jaw pads maintain even pressure on angled and uneven surfaces. Tool-free quick-change converts from clamp to spreader in seconds.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Clamps",
+    "brand": "Irwin",
+    "price": 24.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "throat_depth": "3.75 in",
+      "capacity": "24 in",
+      "clamping_force": "600 lbs",
+      "type": "One-Handed Bar Clamp",
+      "swivel_pads": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["bar clamp", "one-handed", "QUICK-GRIP", "fabrication"]
+  },
+  {
+    "sku": "MRO-10515",
+    "name": "Simpson Strong-Tie ATR 3/8-16 x 12 Inch All-Thread Rod - Zinc Plated",
+    "description": "Zinc-plated low-carbon steel threaded rod for anchor bolt, hanger, and connection rod applications. Full-length UNC threading allows cutting to custom lengths in the field. Simpson Strong-Tie catalog provides tested load values for wood and concrete connections.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Threaded Rods",
+    "brand": "Simpson Strong-Tie",
+    "price": 3.49,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "diameter": "3/8-16",
+      "length": "12 in",
+      "material": "Low-Carbon Steel",
+      "finish": "Zinc Plated",
+      "thread": "UNC Full-Length"
+    },
+    "safety_sheet_id": null,
+    "tags": ["threaded rod", "all-thread", "anchor rod", "hanger"]
+  },
+  {
+    "sku": "MRO-10516",
+    "name": "Portland Bolt 1/2-13 x 36 Inch B7 Threaded Rod - Plain",
+    "description": "ASTM A193 Grade B7 high-strength alloy steel threaded rod for industrial flange bolting and structural connections. 125,000 PSI minimum tensile strength for critical pressure vessel and piping applications. Plain finish suitable for indoor industrial environments.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Threaded Rods",
+    "brand": "Portland Bolt",
+    "price": 12.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "diameter": "1/2-13",
+      "length": "36 in",
+      "grade": "ASTM A193 B7",
+      "material": "Alloy Steel",
+      "finish": "Plain"
+    },
+    "safety_sheet_id": null,
+    "tags": ["B7 threaded rod", "stud bolt", "high strength", "flange"]
+  },
+  {
+    "sku": "MRO-10517",
+    "name": "DeWalt DW2002B25 #2 Phillips Screwdriver Bit - 25 Pack",
+    "description": "Heat-treated S2 modified steel screwdriver bits for maximum durability in cordless drill/drivers and impact drivers. #2 Phillips tip is the most common size for drywall, deck, and general construction screws. Magnetic tip holder included for convenient bit storage.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Hex Bolts",
+    "brand": "DeWalt",
+    "price": 9.99,
+    "unit": "Pack of 25",
+    "in_stock": true,
+    "specs": {
+      "tip_type": "#2 Phillips",
+      "length": "1 in",
+      "material": "S2 Modified Steel",
+      "shank": "1/4 in Hex",
+      "quantity": 25
+    },
+    "safety_sheet_id": null,
+    "tags": ["screwdriver bit", "Phillips", "impact rated", "S2 steel"]
+  },
+  {
+    "sku": "MRO-10518",
+    "name": "Simpson Strong-Tie SD9112R100 #9 x 1-1/2 Inch Strong-Drive SD Connector Screw - 100 Pack",
+    "description": "Structural connector screw designed as a code-compliant nail replacement in Simpson Strong-Tie joist hangers, hurricane ties, and framing connectors. Hex washer head with integral large flange provides bearing surface. Mechanically galvanized for exterior and treated-wood use.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Lag Screws",
+    "brand": "Simpson Strong-Tie",
+    "price": 19.99,
+    "unit": "Box of 100",
+    "in_stock": true,
+    "specs": {
+      "size": "#9 x 1-1/2 in",
+      "type": "Connector Screw",
+      "material": "Carbon Steel",
+      "finish": "Mechanically Galvanized",
+      "head_type": "Hex Washer"
+    },
+    "safety_sheet_id": null,
+    "tags": ["connector screw", "joist hanger", "structural", "Simpson"]
+  },
+  {
+    "sku": "MRO-10519",
+    "name": "Powers Fasteners Trak-It C5 Gas-Actuated Concrete Nailer Pins - 3/4 Inch x 1000",
+    "description": "Heat-treated steel drive pins for gas-actuated concrete nailers attaching track, furring strips, and electrical boxes to poured concrete and CMU. Zinc-plated finish provides corrosion resistance for interior applications. Collated in 10-pin strips for rapid loading.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Anchors",
+    "brand": "Powers Fasteners",
+    "price": 39.99,
+    "unit": "Box of 1000",
+    "in_stock": true,
+    "specs": {
+      "length": "3/4 in",
+      "type": "Drive Pin",
+      "material": "Heat-Treated Steel",
+      "finish": "Zinc Plated",
+      "collation": "10-Pin Strip"
+    },
+    "safety_sheet_id": "SDS-506",
+    "tags": ["concrete pin", "drive pin", "gas nailer", "track fastener"]
+  },
+  {
+    "sku": "MRO-10520",
+    "name": "Hillman USS Flat Washer 1/4 Inch - Stainless Steel 18-8 - 100 Pack",
+    "description": "18-8 stainless steel flat washers providing corrosion resistance for exterior, marine, and food-service fastening applications. USS (wide pattern) diameter distributes bolt load over soft or thin materials. Non-magnetic austenitic stainless maintains appearance without painting.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Washers",
+    "brand": "Hillman",
+    "price": 11.99,
+    "unit": "Box of 100",
+    "in_stock": true,
+    "specs": {
+      "size": "1/4 in",
+      "type": "USS Flat Washer",
+      "material": "18-8 Stainless Steel",
+      "od": "3/4 in",
+      "quantity": 100
+    },
+    "safety_sheet_id": null,
+    "tags": ["flat washer", "stainless steel", "USS", "corrosion resistant"]
+  },
+  {
+    "sku": "MRO-10521",
+    "name": "Heyco Snap-In Nylon Strain Relief Bushing - 3/4 Inch - 50 Pack",
+    "description": "Snap-in nylon strain relief bushings protecting cable jacket from sharp panel edges in electrical enclosures and junction boxes. 3/4-inch mounting hole size fits standard conduit knockouts. UL-listed and RoHS-compliant for commercial and industrial installations.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Clamps",
+    "brand": "Heyco",
+    "price": 22.49,
+    "unit": "Bag of 50",
+    "in_stock": true,
+    "specs": {
+      "mounting_hole": "3/4 in",
+      "material": "Nylon 6/6",
+      "cable_range": "0.250-0.500 in",
+      "color": "Black",
+      "ul_listed": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["strain relief", "bushing", "cable protection", "snap-in"]
+  },
+  {
+    "sku": "MRO-10522",
+    "name": "Loctite 242 Medium-Strength Blue Threadlocker - 36 ml",
+    "description": "Medium-strength anaerobic threadlocker for locking and sealing threaded fasteners from 1/4 to 3/4 inch diameter. Prevents loosening from shock and vibration while allowing removal with standard hand tools. Ideal for maintenance and repair of pumps, compressors, and gearboxes.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Nuts",
+    "brand": "Loctite",
+    "price": 13.99,
+    "unit": "36 ml Bottle",
+    "in_stock": true,
+    "specs": {
+      "type": "Medium-Strength Threadlocker",
+      "color": "Blue",
+      "volume": "36 ml",
+      "fastener_range": "1/4 to 3/4 in",
+      "breakaway_torque": "115 in-lbs"
+    },
+    "safety_sheet_id": "SDS-501",
+    "tags": ["threadlocker", "Loctite", "blue", "vibration resistant"]
+  },
+  {
+    "sku": "MRO-10523",
+    "name": "Loctite 271 High-Strength Red Threadlocker - 36 ml",
+    "description": "High-strength permanent threadlocker for fasteners requiring maximum resistance to loosening. Designed for studs, press fits, and fasteners that are not expected to be removed. Requires heat (>500°F) or specialized hand tools for disassembly.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Nuts",
+    "brand": "Loctite",
+    "price": 14.99,
+    "unit": "36 ml Bottle",
+    "in_stock": true,
+    "specs": {
+      "type": "High-Strength Threadlocker",
+      "color": "Red",
+      "volume": "36 ml",
+      "fastener_range": "1/4 to 1 in",
+      "breakaway_torque": "230 in-lbs"
+    },
+    "safety_sheet_id": "SDS-502",
+    "tags": ["threadlocker", "Loctite", "red", "permanent"]
+  },
+  {
+    "sku": "MRO-10524",
+    "name": "Stanley 83-070 Heavy-Duty C-Clamp - 6 Inch",
+    "description": "Drop-forged steel C-clamp with 6-inch throat depth for welding, fabrication, and assembly tasks. Sliding T-handle provides maximum clamping pressure without wrench assistance. Copper-plated screw resists weld spatter adhesion during tack welding operations.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Clamps",
+    "brand": "Stanley",
+    "price": 16.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "throat_depth": "3.5 in",
+      "capacity": "6 in",
+      "material": "Drop-Forged Steel",
+      "screw": "Copper-Plated",
+      "handle": "Sliding T-Bar"
+    },
+    "safety_sheet_id": null,
+    "tags": ["C-clamp", "welding clamp", "fabrication", "heavy duty"]
+  },
+  {
+    "sku": "MRO-10525",
+    "name": "Marson Klik-Fast Aluminum Blind Rivets 3/16 x 1/4 - 250 Pack",
+    "description": "Large-flange aluminum blind rivets for joining sheet metal, plastic, and fiberglass where hole tolerances are loose. Wide flange head distributes load for reduced pull-through in thin materials. Mandrel retention feature keeps spent mandrel captured after setting.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Rivets",
+    "brand": "Marson",
+    "price": 17.49,
+    "unit": "Box of 250",
+    "in_stock": true,
+    "specs": {
+      "diameter": "3/16 in",
+      "grip_range": "0.063-0.250 in",
+      "material": "Aluminum Body / Aluminum Mandrel",
+      "head_type": "Large Flange",
+      "quantity": 250
+    },
+    "safety_sheet_id": null,
+    "tags": ["blind rivet", "large flange", "aluminum", "sheet metal"]
+  },
+  {
+    "sku": "MRO-10526",
+    "name": "Simpson Strong-Tie ATR 5/8-11 x 36 Inch Threaded Rod - Hot-Dip Galvanized",
+    "description": "Hot-dip galvanized threaded rod for mudsill anchor bolt and structural hold-down installations in seismic and high-wind zones. Meets ASTM A307 Grade A for anchor bolt applications. Thick zinc coating provides long-term corrosion resistance in contact with concrete.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Threaded Rods",
+    "brand": "Simpson Strong-Tie",
+    "price": 15.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "diameter": "5/8-11",
+      "length": "36 in",
+      "grade": "ASTM A307 Grade A",
+      "material": "Low-Carbon Steel",
+      "finish": "Hot-Dip Galvanized"
+    },
+    "safety_sheet_id": null,
+    "tags": ["anchor bolt", "threaded rod", "mudsill", "seismic"]
+  },
+  {
+    "sku": "MRO-10527",
+    "name": "Toggler SNAPTOGGLE BA 3/16-24 Heavy-Duty Toggle Bolt - 50 Pack",
+    "description": "Metal toggle anchor for hollow wall, drywall, and ceiling applications holding up to 265 lbs in 1/2-inch drywall. Unique anti-rotation straps prevent spinning during tightening. Bolt can be removed and reinserted without losing the toggle behind the wall.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Anchors",
+    "brand": "Toggler",
+    "price": 44.99,
+    "unit": "Box of 50",
+    "in_stock": true,
+    "specs": {
+      "bolt_size": "3/16-24",
+      "holding_value": "265 lbs in 1/2\" drywall",
+      "wall_thickness": "3/8 to 3-5/8 in",
+      "type": "Toggle Bolt",
+      "removable_bolt": true
+    },
+    "safety_sheet_id": null,
+    "tags": ["toggle bolt", "drywall anchor", "hollow wall", "heavy duty"]
+  },
+  {
+    "sku": "MRO-10528",
+    "name": "Hillman Grade 5 Hex Bolt Assortment - 240 Piece",
+    "description": "Comprehensive assortment of zinc-plated Grade 5 hex bolts in popular diameters from 1/4 to 1/2 inch and lengths from 1 to 3 inches. Organized in a heavy-duty plastic case with labeled compartments. Ideal for facility maintenance departments and MRO supply rooms.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Hex Bolts",
+    "brand": "Hillman",
+    "price": 59.99,
+    "unit": "Kit of 240",
+    "in_stock": true,
+    "specs": {
+      "sizes": "1/4 to 1/2 in diameter",
+      "lengths": "1 to 3 in",
+      "grade": "Grade 5",
+      "finish": "Zinc Plated",
+      "quantity": 240
+    },
+    "safety_sheet_id": null,
+    "tags": ["hex bolt assortment", "Grade 5", "maintenance kit", "organized"]
+  },
+  {
+    "sku": "MRO-10529",
+    "name": "Milwaukee 48-22-8424 PACKOUT Tool Box with Quick-Adjust Dividers",
+    "description": "Modular tool storage box that connects to all Milwaukee PACKOUT system components via integrated latches. IP65 weather-sealed lid protects contents from rain and dust. Interior dividers slide and lock in multiple positions for customized compartment sizes.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Clamps",
+    "brand": "Milwaukee",
+    "price": 64.99,
+    "unit": "Each",
+    "in_stock": true,
+    "specs": {
+      "dimensions": "22.1\" x 16.2\" x 6.6\"",
+      "weight_capacity": "50 lbs",
+      "ip_rating": "IP65",
+      "system": "PACKOUT",
+      "dividers": "Quick-Adjust"
+    },
+    "safety_sheet_id": null,
+    "tags": ["PACKOUT", "tool box", "modular storage", "weather sealed"]
+  },
+  {
+    "sku": "MRO-10530",
+    "name": "WD-40 Specialist Penetrant Spray - 11 oz",
+    "description": "Fast-acting penetrating spray designed to loosen rusted, corroded, and seized fasteners, valves, and mechanical components. Low surface tension formula wicks into microscopic crevices in threaded connections. Safe on metal, rubber, plastic, and painted surfaces.",
+    "category": "Fasteners & Hardware",
+    "subcategory": "Nuts",
+    "brand": "WD-40",
+    "price": 7.99,
+    "unit": "11 oz Can",
+    "in_stock": true,
+    "specs": {
+      "type": "Penetrating Spray",
+      "volume": "11 oz",
+      "propellant": "CO2",
+      "smart_straw": true,
+      "voc_compliant": true
+    },
+    "safety_sheet_id": "SDS-503",
+    "tags": ["penetrant", "rust loosener", "seized bolt", "spray lubricant"]
+  }
+]
