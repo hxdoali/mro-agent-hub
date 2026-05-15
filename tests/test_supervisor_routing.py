@@ -38,22 +38,22 @@ def _classify_intent(message: str) -> str:
     """Simple rule-based classifier for testing (mirrors supervisor logic)."""
     msg = message.lower()
 
+    order_signals = ["order", "reorder", "in stock", "availability", "history"]
+    knowledge_signals = ["safety data", "ppe", "sds", "hazard", "compliance", "data sheet", "handling"]
     product_signals = ["show me", "find me", "what do you have", "compare", "drill", "filter",
                        "breaker", "glasses", "need a", "hard hat"]
-    knowledge_signals = ["safety", "ppe", "sds", "hazard", "compliance", "data sheet", "handling"]
-    order_signals = ["order", "reorder", "in stock", "availability", "history"]
 
-    product_score = sum(1 for s in product_signals if s in msg)
-    knowledge_score = sum(1 for s in knowledge_signals if s in msg)
     order_score = sum(1 for s in order_signals if s in msg)
+    knowledge_score = sum(1 for s in knowledge_signals if s in msg)
+    product_score = sum(1 for s in product_signals if s in msg)
 
     if max(product_score, knowledge_score, order_score) == 0:
         return "direct"
-    if product_score >= knowledge_score and product_score >= order_score:
-        return "product_search"
-    if knowledge_score >= order_score:
+    if order_score >= product_score and order_score >= knowledge_score:
+        return "order"
+    if knowledge_score >= product_score:
         return "knowledge"
-    return "order"
+    return "product_search"
 
 
 @pytest.mark.parametrize("query", PRODUCT_QUERIES)
